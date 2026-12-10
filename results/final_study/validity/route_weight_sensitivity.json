@@ -1,0 +1,94 @@
+{
+  "by_side_and_weight": {
+    "bypass_right": {
+      "0.0": {
+        "trials": 678,
+        "requested_eligible": 158,
+        "preferred_selected": 50,
+        "waits": 384
+      },
+      "0.1": {
+        "trials": 678,
+        "requested_eligible": 158,
+        "preferred_selected": 102,
+        "waits": 384
+      },
+      "0.25": {
+        "trials": 678,
+        "requested_eligible": 158,
+        "preferred_selected": 102,
+        "waits": 384
+      },
+      "0.5": {
+        "trials": 678,
+        "requested_eligible": 158,
+        "preferred_selected": 158,
+        "waits": 384
+      },
+      "1.0": {
+        "trials": 678,
+        "requested_eligible": 158,
+        "preferred_selected": 158,
+        "waits": 384
+      },
+      "2.0": {
+        "trials": 678,
+        "requested_eligible": 158,
+        "preferred_selected": 158,
+        "waits": 384
+      },
+      "4.0": {
+        "trials": 678,
+        "requested_eligible": 158,
+        "preferred_selected": 158,
+        "waits": 384
+      }
+    },
+    "bypass_left": {
+      "0.0": {
+        "trials": 678,
+        "requested_eligible": 119,
+        "preferred_selected": 81,
+        "waits": 384
+      },
+      "0.1": {
+        "trials": 678,
+        "requested_eligible": 119,
+        "preferred_selected": 81,
+        "waits": 384
+      },
+      "0.25": {
+        "trials": 678,
+        "requested_eligible": 119,
+        "preferred_selected": 81,
+        "waits": 384
+      },
+      "0.5": {
+        "trials": 678,
+        "requested_eligible": 119,
+        "preferred_selected": 119,
+        "waits": 384
+      },
+      "1.0": {
+        "trials": 678,
+        "requested_eligible": 119,
+        "preferred_selected": 119,
+        "waits": 384
+      },
+      "2.0": {
+        "trials": 678,
+        "requested_eligible": 119,
+        "preferred_selected": 119,
+        "waits": 384
+      },
+      "4.0": {
+        "trials": 678,
+        "requested_eligible": 119,
+        "preferred_selected": 119,
+        "waits": 384
+      }
+    }
+  },
+  "decisions_sha256": "788d91968eee9ce4dfb20da9d71ad976d483153a045a3fdc3b3e5d8144f5cf20",
+  "scope": "Fixed right/left-only trials; no weights fit to action labels"
+}

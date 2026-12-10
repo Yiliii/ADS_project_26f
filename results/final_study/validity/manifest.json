@@ -1,0 +1,101 @@
+{
+  "schema": "ads-study/2",
+  "source_sha256": "5c5612eeaab36e990ce0c3f475ef1024a717dc3e701b8030497a1dacac3bc173",
+  "library_sha256": "618c7bae3e57701b027a1561a0e6ff6325698a181812817411aa8891713aeef8",
+  "library": {
+    "schema_version": 1,
+    "library_id": "ads-social-requirements",
+    "library_version": "2.0.0",
+    "spatial_representation": "SNEI qualitative egocentric bearing sectors and distance bands",
+    "rules": [
+      {
+        "rule_id": "personal-space",
+        "version": "2.0.0",
+        "kind": "personal_space",
+        "trigger": "each_agent_with_relative_position",
+        "participant_selector": "individually grounded annotated agents",
+        "grounding_sources": [
+          "Agents.*.PositionToRobot",
+          "Agents.*.ProximityToRobot"
+        ],
+        "base_angular_buffer_steps": 0,
+        "profile_buffer_field": "personal_space_buffer_bands",
+        "uncertainty": "The annotated relative sector and categorical distance band are retained; no metric coordinates are inferred.",
+        "severity": "hard"
+      },
+      {
+        "rule_id": "interaction-space",
+        "version": "2.0.0",
+        "kind": "interaction_space",
+        "trigger": "active_social_group_and_relative_position",
+        "participant_selector": "explicit association, or one annotated engaged group entity in annotation proxy mode",
+        "grounding_sources": [
+          "Agents.*.PositionToRobot",
+          "Agents.*.ProximityToRobot",
+          "Agents.*.Interaction Orientation.Engagement Type"
+        ],
+        "base_angular_buffer_steps": 1,
+        "profile_buffer_field": "interaction_space_buffer_bands",
+        "uncertainty": "The group is represented as the union of participant sectors and distance bands; no inter-person distance or metric interaction boundary is inferred.",
+        "severity": "hard"
+      },
+      {
+        "rule_id": "photo-view",
+        "version": "2.0.0",
+        "kind": "viewing_region",
+        "trigger": "explicit_photographer_and_subject_roles_with_metric_positions",
+        "participant_selector": "role_matched_photography_participants",
+        "grounding_sources": [
+          "explicit metric coordinates and roles"
+        ],
+        "severity": "hard",
+        "uncertainty": "Authored metric viewing cone. Not grounded from SNEI qualitative cells."
+      }
+    ]
+  },
+  "profile": {
+    "profile_name": "balanced",
+    "personal_space_buffer_bands": 0,
+    "interaction_space_buffer_bands": 1,
+    "social_intrusion_weight": 1.0,
+    "vlm_route_preference_weight": 0.25,
+    "user_feedback_weight": 2.0,
+    "wait_cost": 10.0,
+    "preferred_routes": {}
+  },
+  "interpreter": "deterministic",
+  "methods": [
+    "geometry",
+    "personal",
+    "strict",
+    "strict_personalized",
+    "soft_personalized"
+  ],
+  "python": "3.12.13",
+  "source_files": {
+    "__init__.py": "c8351dfe2dd6b6a0a74e3b33895c134105fd1032a607e4c835668345b098f4e1",
+    "__main__.py": "82ae038291be0090fe4e85c3a33b5fed8a00c339fd3f80c2bff1e68ae126dbcd",
+    "cli.py": "fb31a79c9baaca00e5b0bf4abf1887c1113934507d1dfb4e9d411b743929e772",
+    "context_recovery.py": "b66fe74cf0ad936a7039ea305ceee590e964e987f19097b0bc4e7f40dc2909b1",
+    "controlled.py": "1c8e2c7e1fea95a8b331bd817787e0c852469d9f74aeaff9bcfad7e7f5b5dc30",
+    "dataset.py": "ec8c819aff1afb67c512bac6383c948c0882148168d29ee55383b08ad4d25a97",
+    "experiment.py": "28d12f0c48e1286a9d0cb8b143d5a186986af7cbd0b0e11082549df2936a8431",
+    "feedback.py": "45ce83178cce8c1feaa5ae41938b911c23ac91e677c1c37a474e6377d5c50b06",
+    "grounding.py": "ae4e2d2989691bc0e2cd4396dc96ff730ca684531cd5f785d7d331d97a1f66e6",
+    "metrics.py": "f4c4ac3178db88fe8c7d5d8125d132cf69fb133d618569413c52975083245859",
+    "personalization.py": "b4739f3d83a435502e8d2797d16f6e99e7624432848a45e53d274f0c7f471711",
+    "planning.py": "97711367a6ba3756e12326123842600ea3dd3fc09cc26e9f668f5c85b86754dc",
+    "profile.py": "f235173ac156abd06c7ea2d7e56362fdd58db513147b15811e97b4fce2fefece",
+    "references.py": "fdd7236e482289b0cab0e4982024c1471f87a3167a869f694f3cd1decd5827bd",
+    "strict_context_backend.py": "df4a9de74a9e9bf80bd111148027e55e225621e07dd2e224df0aea074b8cb3cd",
+    "study.py": "0ec55f42f38487cb5c4e500b66f74017e58ee14589cac7ab08afad18464aef46",
+    "types.py": "eedd30c950429209c1b787117ee081ea66e495784f1ac325d62291fd5215ff61",
+    "vision.py": "daaefb21cc34ea3f9db9b1d0fc08e69cab2133fa7cae3a816eb4c6ce94ef287f",
+    "vlm_experiment.py": "54d48074df648bc78a475ea3912f57e8e18edcd63eb032144a4912383173aa86"
+  },
+  "route_abstraction": "frontal-lanes/2",
+  "comfort_policy": "fixed-core-soft-envelope/1",
+  "waiting_scope": "defer decision, not a verified stationary trajectory",
+  "sample_count": 48,
+  "decision_count": 240
+}

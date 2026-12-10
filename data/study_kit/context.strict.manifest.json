@@ -1,0 +1,523 @@
+{
+  "input_sha256": "30c4302a8a19f4d95788a72cbb73ac54dd432c19ff4359aadd85b535a6fb59e2",
+  "model_path": "/home/ybai07/Class/ADS/models/Qwen2-VL-7B-Instruct",
+  "model_id": "Qwen/Qwen2-VL-7B-Instruct",
+  "model_revision": "eed13092ef92e448dd6875b2a00151bd3f7db0ac",
+  "backend": "ads_nav.strict_context_backend:NavigationModel",
+  "reuse_context": false,
+  "prompt": "Infer visible social context. The supplied roster contains annotation\nIDs, qualitative positions and person counts only. Associate IDs only when the image\nand roster support the match. Never infer all nearby people are a group. Abstain from\nuncertain associations. Return one JSON object with keys active_group (boolean or null),\ninteraction_type (conversation, photography, group_activity, independent_people, unknown),\npeople_count (nonnegative integer or null), interactions (array of objects with type,\nparticipants as roster IDs, uncertain as boolean), caption (one factual sentence),\nexplanation (one concise public justification). Empty participants means unresolved.\nNo private reasoning. Annotation positions are auxiliary inputs, not visual predictions.\n",
+  "prompt_version": "ads-social-context/2",
+  "generation": {
+    "do_sample": false,
+    "max_new_tokens": 512
+  },
+  "local_model_configs": {
+    "chat_template.json": "ad60d90252ed0b0705ba14e2d0ad0fec0beac1ea955642b54059b36052d8bc96",
+    "tokenizer_config.json": "ff5c4fd898fe8c39591eb70e5d39d2782802d4204d6ae9ba1223252f354842a0",
+    "tokenizer.json": "cb63a0a23eef3d5b01063a9880a1925a65aaf4d1591d519910ee3527852950a0",
+    "generation_config.json": "85fb0349cef993fe7d1cab4baa61c81a42326c3a549dc220fcecb43e6eea3413",
+    "config.json": "4745aaba24756172765cb804b86512792202df6c65ac28989355971bbb27649c",
+    "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+    "preprocessor_config.json": "b5eaad0c2815f07631535dcc58f3c462b0d73693638ad21d19f3c50820eae1cc",
+    "model.safetensors.index.json": "4cb1cbc47a33f4b18226b5d938127227cbdcb21bf0448f78aa665e3dbe7f15d6"
+  },
+  "weight_file_stats": {
+    "model-00001-of-00005.safetensors": {
+      "bytes": 3898649896,
+      "mtime_ns": 1794418473953413611
+    },
+    "model-00004-of-00005.safetensors": {
+      "bytes": 3864733680,
+      "mtime_ns": 1794418490680824708
+    },
+    "model-00002-of-00005.safetensors": {
+      "bytes": 3864726320,
+      "mtime_ns": 1794418479892559573
+    },
+    "model-00005-of-00005.safetensors": {
+      "bytes": 1089994880,
+      "mtime_ns": 1794418493934904681
+    },
+    "model-00003-of-00005.safetensors": {
+      "bytes": 3864726424,
+      "mtime_ns": 1794418485232690813
+    }
+  },
+  "inference_source_sha256": "d860177aaf1facec46a78d3892adc1db08dc9ba98c1695bd5f9994a73a7021bc",
+  "workflow_source_sha256": "d96fb824d9c85621f3ad2174ebf54d0740bade5342f554ed97317905f6ed9808",
+  "backend_source_sha256": "df4a9de74a9e9bf80bd111148027e55e225621e07dd2e224df0aea074b8cb3cd",
+  "association_note": "Qualitative annotation assisted. Participant correctness requires independent labels.",
+  "errors": [
+    {
+      "sample_id": "ade14ddc129a5e69a2d85962b895126094a243b4ac1b798f5ebe45da048ff7a9",
+      "error": "Invalid participant association",
+      "raw_response": "{\"active_group\": true, \"interaction_type\": \"group_activity\", \"people_count\": 10, \"interactions\": [{\"type\": \"group_activity\", \"participants\": [\"Agent1\", \"Agent2\", \"Agent3\", \"Agent4\", \"Agent5\", \"Agent6\", \"Agent7\", \"Agent8\", \"Agent9\", \"Agent10\"], \"uncertain\": false}], \"caption\": \"A group of people is lined up at a food counter.\", \"explanation\": \"The image shows a group of people standing in a queue, indicating a shared activity.\"}"
+    },
+    {
+      "sample_id": "523101bced6f1c2080b6c2393f71ea4c5f75b376055d80df5f138024ecbf407c",
+      "error": "Invalid participant association",
+      "raw_response": "{\"active_group\": true, \"interaction_type\": \"group_activity\", \"people_count\": 3, \"interactions\": [{\"type\": \"group_activity\", \"participants\": [\"Agent1\", \"Agent2\", \"Agent3\"], \"uncertain\": false}], \"caption\": \"A group of three people is engaged in a group activity.\", \"explanation\": \"The individuals are walking together and appear to be participating in a shared activity.\"}"
+    },
+    {
+      "sample_id": "6fb8c763dedd047882b92b84e4c4d115d4061fef095f3d86a2ae5fd960585b3a",
+      "error": "Invalid participant association",
+      "raw_response": "{\"active_group\": true, \"interaction_type\": \"group_activity\", \"people_count\": 2, \"interactions\": [{\"type\": \"group_activity\", \"participants\": [\"Agent1\", \"Agent2\"], \"uncertain\": false}], \"caption\": \"Two people are engaged in a group activity.\", \"explanation\": \"The individuals are standing together near a counter, suggesting a shared activity.\"}"
+    },
+    {
+      "sample_id": "fcf1839ea9d1e406c42e41dae92c4e8cb4e0a2020d5a2d0d9d3a5b392f3ad163",
+      "error": "Invalid participant association",
+      "raw_response": "{\"active_group\": true, \"interaction_type\": \"group_activity\", \"people_count\": 5, \"interactions\": [{\"type\": \"group_activity\", \"participants\": [\"Agent1\", \"Agent2\", \"Agent3\", \"Agent4\", \"Agent5\"], \"uncertain\": false}], \"caption\": \"A group of people is engaged in a group activity.\", \"explanation\": \"The individuals are standing together and appear to be participating in a coordinated activity.\"}"
+    },
+    {
+      "sample_id": "6fda99cb50aead6be6a3c67248297cb4592327974f147030bd5d8d8a51b56a7a",
+      "error": "Invalid group type",
+      "raw_response": "{\"active_group\": true, \"interaction_type\": \"group_activity\", \"people_count\": 3, \"interactions\": [{\"type\": \"walking\", \"participants\": [\"Agent1\", \"Agent2\"], \"uncertain\": false}, {\"type\": \"walking\", \"participants\": [\"Agent1\", \"Agent3\"], \"uncertain\": false}], \"caption\": \"A group of people is walking together.\", \"explanation\": \"The individuals are moving in the same direction and are in close proximity to each other.\"}"
+    },
+    {
+      "sample_id": "1f047d350b05e4d8e693a0dc6bb13a82ee6f59a234912014cda2400c3d2fcebd",
+      "error": "Invalid participant association",
+      "raw_response": "{\"active_group\": true, \"interaction_type\": \"group_activity\", \"people_count\": 5, \"interactions\": [{\"type\": \"conversation\", \"participants\": [\"Agent1\", \"Agent2\", \"Agent3\", \"Agent4\", \"Agent5\"], \"uncertain\": false}], \"caption\": \"A group of people is engaged in a conversation on a brick-paved path.\", \"explanation\": \"The group is actively interacting with each other, as indicated by their body language and proximity.\"}"
+    },
+    {
+      "sample_id": "3c5834a766b31e04f2245ef29e3084d915281bd2e3e90349169ad97d81f41b14",
+      "error": "Invalid participant association",
+      "raw_response": "{\"active_group\": true, \"interaction_type\": \"group_activity\", \"people_count\": 4, \"interactions\": [{\"type\": \"conversation\", \"participants\": [\"Agent1\", \"Agent2\", \"Agent3\", \"Agent4\"], \"uncertain\": false}], \"caption\": \"A group of people is walking together on a sidewalk.\", \"explanation\": \"The individuals are engaged in a shared activity, indicating a group interaction.\"}"
+    },
+    {
+      "sample_id": "8fac8c454be40b6e2699f42b803e87bf623d5cda41f4d5d50c33e88d7114d84a",
+      "error": "Invalid group type",
+      "raw_response": "{\"active_group\": true, \"interaction_type\": \"group_activity\", \"people_count\": 5, \"interactions\": [{\"type\": \"walking\", \"participants\": [\"Agent1\", \"Agent2\", \"Agent3\", \"Agent4\", \"Agent5\"], \"uncertain\": false}], \"caption\": \"A group of people is walking together on a city street.\", \"explanation\": \"The individuals are moving in the same direction and appear to be part of a group activity.\"}"
+    },
+    {
+      "sample_id": "42acb603ca7d575825858163068bd970a40d3a20f4bc76b50de97f2043220d91",
+      "error": "Invalid group type",
+      "raw_response": "{\"active_group\": true, \"interaction_type\": \"group_activity\", \"people_count\": 2, \"interactions\": [{\"type\": \"walking\", \"participants\": [\"Agent1\", \"Agent2\"], \"uncertain\": false}], \"caption\": \"Two people are walking together on a city street.\", \"explanation\": \"The individuals are moving in the same direction and are in close proximity, indicating a shared activity.\"}"
+    },
+    {
+      "sample_id": "bbf8573732f40c8318be1af3d91ced07ac65d24596ea2b143c0f56ccd0ef0297",
+      "error": "Resolved group must represent at least two people",
+      "raw_response": "{\"active_group\": true, \"interaction_type\": \"group_activity\", \"people_count\": 6, \"interactions\": [{\"type\": \"conversation\", \"participants\": [\"Agent1\", \"Agent2\"], \"uncertain\": false}, {\"type\": \"conversation\", \"participants\": [\"Agent3\", \"Agent4\"], \"uncertain\": false}, {\"type\": \"conversation\", \"participants\": [\"Agent5\"], \"uncertain\": false}], \"caption\": \"A group of people is engaged in a conversation on a brick-paved path.\", \"explanation\": \"The image shows a group of people walking together on a brick-paved path, with some individuals engaged in conversation.\"}"
+    },
+    {
+      "sample_id": "9e7343e9427e119d9ab4c902023a2460ca3b13433987f1d3dd4beb3760ccf20c",
+      "error": "Resolved group must represent at least two people",
+      "raw_response": "{\"active_group\": true, \"interaction_type\": \"group_activity\", \"people_count\": 5, \"interactions\": [{\"type\": \"conversation\", \"participants\": [\"Agent1\", \"Agent2\"], \"uncertain\": false}, {\"type\": \"conversation\", \"participants\": [\"Agent3\", \"Agent4\"], \"uncertain\": false}, {\"type\": \"conversation\", \"participants\": [\"Agent5\"], \"uncertain\": false}], \"caption\": \"A group of people is engaged in a conversation outside a building.\", \"explanation\": \"The individuals are standing in a circle, facing each other, indicating a social interaction.\"}"
+    },
+    {
+      "sample_id": "1ff3fecbff6947232165fe38e44cc12ecb5dd7e989797324509c0ca4232138d6",
+      "error": "Invalid participant association",
+      "raw_response": "{\"active_group\": true, \"interaction_type\": \"group_activity\", \"people_count\": 4, \"interactions\": [{\"type\": \"group_activity\", \"participants\": [\"Agent1\", \"Agent2\", \"Agent3\", \"Agent4\"], \"uncertain\": false}], \"caption\": \"A group of people is engaged in a group activity.\", \"explanation\": \"The individuals are walking together and appear to be participating in a shared activity.\"}"
+    },
+    {
+      "sample_id": "22c715f05f4ef9046755cc325c24d6ab281f602ff3222cb35297d2099a260fc7",
+      "error": "Invalid participant association",
+      "raw_response": "{\"active_group\": true, \"interaction_type\": \"group_activity\", \"people_count\": 2, \"interactions\": [{\"type\": \"conversation\", \"participants\": [\"Agent1\", \"Agent2\"], \"uncertain\": false}], \"caption\": \"Two people engage in a conversation on the sidewalk.\", \"explanation\": \"The individuals are walking side by side and appear to be engaged in a conversation.\"}"
+    },
+    {
+      "sample_id": "8f24e063d7127d3ef0a26e3e7b838e99cb07d0a303538f3ca3ee71c190495230",
+      "error": "Invalid participant association",
+      "raw_response": "{\"active_group\": true, \"interaction_type\": \"group_activity\", \"people_count\": 10, \"interactions\": [{\"type\": \"conversation\", \"participants\": [\"Agent1\", \"Agent2\"], \"uncertain\": false}], \"caption\": \"A group of people is walking together on a sidewalk.\", \"explanation\": \"The group is engaged in a shared activity, likely a conversation, as they walk down the street.\"}"
+    },
+    {
+      "sample_id": "d5b8617422f62ae2629aa8223c06567e3be6aa55296295bd635835a5151ca7e1",
+      "error": "Invalid group type",
+      "raw_response": "{\"active_group\": true, \"interaction_type\": \"group_activity\", \"people_count\": 5, \"interactions\": [{\"type\": \"playing\", \"participants\": [\"Agent1\", \"Agent2\"], \"uncertain\": false}, {\"type\": \"playing\", \"participants\": [\"Agent3\", \"Agent4\"], \"uncertain\": false}, {\"type\": \"playing\", \"participants\": [\"Agent5\"], \"uncertain\": false}], \"caption\": \"A group of people is engaged in a game of beer pong.\", \"explanation\": \"The individuals are standing around a table with red cups, indicating a game of beer pong.\"}"
+    },
+    {
+      "sample_id": "292d86f7def3fc7cbf5956f77bf58c4499a99e730e2b88c225f2b8ab08576043",
+      "error": "Invalid participant association",
+      "raw_response": "{\"active_group\": true, \"interaction_type\": \"group_activity\", \"people_count\": 4, \"interactions\": [{\"type\": \"conversation\", \"participants\": [\"Agent1\", \"Agent2\", \"Agent3\", \"Agent4\"], \"uncertain\": false}], \"caption\": \"A group of people is walking together on a campus path.\", \"explanation\": \"The individuals are engaged in a shared activity, likely a conversation, as they walk together.\"}"
+    },
+    {
+      "sample_id": "5aa89f90decde51bcfa26656fed7fa714c2dd6196a432bea4e6659c272db0fe3",
+      "error": "Resolved group must represent at least two people",
+      "raw_response": "{\"active_group\": true, \"interaction_type\": \"group_activity\", \"people_count\": 5, \"interactions\": [{\"type\": \"conversation\", \"participants\": [\"Agent1\", \"Agent2\"], \"uncertain\": false}, {\"type\": \"conversation\", \"participants\": [\"Agent3\", \"Agent4\"], \"uncertain\": false}, {\"type\": \"conversation\", \"participants\": [\"Agent5\"], \"uncertain\": false}], \"caption\": \"A group of people is walking together on a sunny day.\", \"explanation\": \"The individuals are engaged in a shared activity, indicating a group interaction.\"}"
+    },
+    {
+      "sample_id": "9bc4d8a67c0f8f0c93abe645b1e8469284162417cd482913af4c267b472da063",
+      "error": "Resolved group must represent at least two people",
+      "raw_response": "{\"active_group\": true, \"interaction_type\": \"conversation\", \"people_count\": 8, \"interactions\": [{\"type\": \"conversation\", \"participants\": [\"Agent1\", \"Agent2\"], \"uncertain\": false}, {\"type\": \"conversation\", \"participants\": [\"Agent3\", \"Agent4\"], \"uncertain\": false}, {\"type\": \"conversation\", \"participants\": [\"Agent5\"], \"uncertain\": false}], \"caption\": \"A group of people is engaged in a conversation.\", \"explanation\": \"The individuals are standing close together and appear to be having a discussion.\"}"
+    },
+    {
+      "sample_id": "6fcd71819d03e7698f32de68db8b74828046aac69985f6f29c6159b15f01bbc7",
+      "error": "Invalid participant association",
+      "raw_response": "{\"active_group\":true,\"interaction_type\":\"group_activity\",\"people_count\":5,\"interactions\":[{\"type\":\"conversation\",\"participants\":[\"Agent1\",\"Agent2\"],\"uncertain\":false}],\"caption\":\"A group of people is engaged in a conversation on a campus walkway.\",\"explanation\":\"The individuals are walking together and appear to be in conversation, indicating a group activity.\"}"
+    },
+    {
+      "sample_id": "650aee93afb43f87b2997a6142263bc5fc563ebc7dbfc4140746dab1d379bba7",
+      "error": "Invalid participant association",
+      "raw_response": "{\"active_group\": true, \"interaction_type\": \"group_activity\", \"people_count\": 3, \"interactions\": [{\"type\": \"group_activity\", \"participants\": [\"Agent1\", \"Agent2\", \"Agent3\"], \"uncertain\": false}], \"caption\": \"A group of people is engaged in a shared activity.\", \"explanation\": \"The individuals are walking together and appear to be participating in a common event or activity.\"}"
+    },
+    {
+      "sample_id": "a7f9a99c86a3b60b586b646a2efcf6d80689371c9241ffd931408f8947937069",
+      "error": "Resolved group must represent at least two people",
+      "raw_response": "{\"active_group\": true, \"interaction_type\": \"group_activity\", \"people_count\": 10, \"interactions\": [{\"type\": \"conversation\", \"participants\": [\"Agent1\", \"Agent2\"], \"uncertain\": false}, {\"type\": \"conversation\", \"participants\": [\"Agent3\", \"Agent4\"], \"uncertain\": false}, {\"type\": \"conversation\", \"participants\": [\"Agent5\"], \"uncertain\": false}], \"caption\": \"A group of people is engaged in a conversation.\", \"explanation\": \"Multiple individuals are seen standing and talking to each other in a public space.\"}"
+    },
+    {
+      "sample_id": "fdcd202610708fe9849e52a0742c7a580101a80ea698543930431e8759c4c002",
+      "error": "Invalid participant association",
+      "raw_response": "{\"active_group\": true, \"interaction_type\": \"group_activity\", \"people_count\": 10, \"interactions\": [{\"type\": \"conversation\", \"participants\": [\"Agent1\", \"Agent2\", \"Agent3\", \"Agent4\", \"Agent5\", \"Agent6\", \"Agent7\", \"Agent8\", \"Agent9\", \"Agent10\"], \"uncertain\": false}], \"caption\": \"A group of people is engaged in a conversation outside a building.\", \"explanation\": \"The group is standing together and appears to be having a discussion.\"}"
+    },
+    {
+      "sample_id": "e05fa3eebc925c9b0f2f65694c5c718d59db961687123a2a586e41ab7957f09d",
+      "error": "Invalid participant association",
+      "raw_response": "{\"active_group\": true, \"interaction_type\": \"group_activity\", \"people_count\": 12, \"interactions\": [{\"type\": \"group_activity\", \"participants\": [\"Agent1\", \"Agent2\", \"Agent3\", \"Agent4\", \"Agent5\", \"Agent6\", \"Agent7\", \"Agent8\", \"Agent9\", \"Agent10\", \"Agent11\", \"Agent12\"], \"uncertain\": false}], \"caption\": \"A group of people is engaged in a group activity.\", \"explanation\": \"The individuals are standing together and appear to be participating in a shared activity.\"}"
+    },
+    {
+      "sample_id": "b51d3e03bc69a8588ca9db5e9c53be9367e72bcd356f8738d4efb82edee054a3",
+      "error": "Invalid participant association",
+      "raw_response": "{\"active_group\":true,\"interaction_type\":\"group_activity\",\"people_count\":10,\"interactions\":[{\"type\":\"conversation\",\"participants\":[\"Agent1\",\"Agent2\"],\"uncertain\":false}],\"caption\":\"People are gathered outside a building, possibly for an event.\",\"explanation\":\"The presence of a large inflatable balloon and a sign indicating 'Gate 14' suggests a public gathering or event.\"}"
+    },
+    {
+      "sample_id": "cd56aee28889207df770d816878ffba29371f52567281e02bb89432c93a72de3",
+      "error": "Invalid participant association",
+      "raw_response": "{\"active_group\": true, \"interaction_type\": \"group_activity\", \"people_count\": 6, \"interactions\": [{\"type\": \"conversation\", \"participants\": [\"Agent1\", \"Person1\"], \"uncertain\": false}], \"caption\": \"A group of people is engaged in a conversation.\", \"explanation\": \"The participants are facing each other and appear to be in a discussion.\"}"
+    },
+    {
+      "sample_id": "817dd93e190fa61651dee49c8ca6611f347186bdcd8315d3db16f4079e6de139",
+      "error": "Invalid participant association",
+      "raw_response": "{\"active_group\": true, \"interaction_type\": \"group_activity\", \"people_count\": 2, \"interactions\": [{\"type\": \"conversation\", \"participants\": [\"Agent1\", \"Agent2\"], \"uncertain\": false}], \"caption\": \"Two people engage in a conversation.\", \"explanation\": \"The individuals are walking together and appear to be having a conversation.\"}"
+    },
+    {
+      "sample_id": "e4c2352921876dcb8973c723ef4d0eec848a3065fb57dcac8ceb12a9c0cbd0d5",
+      "error": "Invalid participant association",
+      "raw_response": "{\"active_group\": true, \"interaction_type\": \"group_activity\", \"people_count\": 4, \"interactions\": [{\"type\": \"group_activity\", \"participants\": [\"Agent1\", \"Agent2\", \"Agent3\", \"Agent4\"], \"uncertain\": false}], \"caption\": \"A group of people is engaged in a shared activity.\", \"explanation\": \"The individuals are standing close together and appear to be participating in a coordinated activity.\"}"
+    },
+    {
+      "sample_id": "6cdb7de76eb5fffc0c87147fe67d8da27ba709e92e8a3c4ec4e51a488e45c4f0",
+      "error": "Invalid participant association",
+      "raw_response": "{\"active_group\": true, \"interaction_type\": \"group_activity\", \"people_count\": 3, \"interactions\": [{\"type\": \"group_activity\", \"participants\": [\"Agent1\", \"Agent2\", \"Agent3\"], \"uncertain\": false}], \"caption\": \"A group of three people is engaged in a group activity.\", \"explanation\": \"The participants are walking together and appear to be participating in a coordinated activity.\"}"
+    },
+    {
+      "sample_id": "7a913359659da391aff6eeea4e8e6841e8b8c58b4b49d77170796aff157b8077",
+      "error": "Invalid participant association",
+      "raw_response": "{\"active_group\": true, \"interaction_type\": \"group_activity\", \"people_count\": 6, \"interactions\": [{\"type\": \"group_activity\", \"participants\": [\"Agent1\", \"Agent2\", \"Agent3\", \"Agent4\", \"Agent5\", \"Agent6\"], \"uncertain\": false}], \"caption\": \"A group of people is engaged in a shared activity.\", \"explanation\": \"The individuals are standing close together, suggesting a coordinated group activity.\"}"
+    },
+    {
+      "sample_id": "0c7ed1b8d897804e3feeb467574d58d7782d307351b9db06b8b0acccfb4d40e0",
+      "error": "Invalid participant association",
+      "raw_response": "{\"active_group\":true,\"interaction_type\":\"group_activity\",\"people_count\":10,\"interactions\":[{\"type\":\"group_activity\",\"participants\":[\"Agent1\",\"Agent2\",\"Agent3\",\"Agent4\",\"Agent5\",\"Agent6\",\"Agent7\",\"Agent8\",\"Agent9\",\"Agent10\"],\"uncertain\":false}],\"caption\":\"A group of people is engaged in a group activity outside a building.\",\"explanation\":\"The individuals are gathered around a large inflatable ball, suggesting a group activity.\"}"
+    },
+    {
+      "sample_id": "b4381e8c5dc1e8eb408ec302fa2a8aaf8e36f89f8907998e1632da19fa639a82",
+      "error": "Invalid participant association",
+      "raw_response": "{\"active_group\": true, \"interaction_type\": \"group_activity\", \"people_count\": 12, \"interactions\": [{\"type\": \"conversation\", \"participants\": [\"Agent1\", \"Agent2\"], \"uncertain\": false}], \"caption\": \"A group of people is engaged in a conversation.\", \"explanation\": \"The participants are facing each other and appear to be in a discussion.\"}"
+    },
+    {
+      "sample_id": "6c61560df7457828898cc204ece2e8d1b9b0d7d73286c4994aaa8bf1105bb624",
+      "error": "Invalid participant association",
+      "raw_response": "{\"active_group\":true,\"interaction_type\":\"group_activity\",\"people_count\":20,\"interactions\":[{\"type\":\"conversation\",\"participants\":[\"Agent1\",\"Agent2\"],\"uncertain\":false}],\"caption\":\"People are walking down a street near a building.\",\"explanation\":\"The image shows a group of people walking together, indicating a social activity.\"}"
+    },
+    {
+      "sample_id": "af50edb8a73551a60f163cd3b978988f1104695a93723af24b40eba4a698630a",
+      "error": "Invalid participant association",
+      "raw_response": "{\"active_group\": true, \"interaction_type\": \"group_activity\", \"people_count\": 5, \"interactions\": [{\"type\": \"group_activity\", \"participants\": [\"Agent1\", \"Agent2\", \"Agent3\", \"Agent4\", \"Agent5\"], \"uncertain\": false}], \"caption\": \"A group of people is engaged in a shared activity.\", \"explanation\": \"The individuals are walking together and appear to be participating in a coordinated event or activity.\"}"
+    },
+    {
+      "sample_id": "67624cde2d494cefea18fa541a538e61ed7f72ec5c6159b76cf97476464001c1",
+      "error": "Invalid participant association",
+      "raw_response": "{\"active_group\": true, \"interaction_type\": \"group_activity\", \"people_count\": 5, \"interactions\": [{\"type\": \"group_activity\", \"participants\": [\"Agent1\", \"Agent2\", \"Agent3\", \"Agent4\", \"Agent5\"], \"uncertain\": false}], \"caption\": \"A group of people is engaged in a shared activity.\", \"explanation\": \"The individuals are walking together, suggesting a common purpose or destination.\"}"
+    },
+    {
+      "sample_id": "0970efb58668a13505c9f18ff9a456242f9c549634711b9ca0bb6f17cc00551f",
+      "error": "Invalid group type",
+      "raw_response": "{\"active_group\": true, \"interaction_type\": \"group_activity\", \"people_count\": 6, \"interactions\": [{\"type\": \"walking\", \"participants\": [\"Agent1\", \"Agent2\", \"Agent3\"], \"uncertain\": false}], \"caption\": \"A group of people is walking together.\", \"explanation\": \"The individuals are moving in the same direction and are close to each other, indicating a shared activity.\"}"
+    },
+    {
+      "sample_id": "ff2d982c29219948702b1662b27e97b6da75d7ee28919750bd7ec007f43b3b9e",
+      "error": "Invalid participant association",
+      "raw_response": "{\"active_group\": true, \"interaction_type\": \"group_activity\", \"people_count\": 15, \"interactions\": [{\"type\": \"conversation\", \"participants\": [\"Agent1\", \"Agent2\"], \"uncertain\": false}], \"caption\": \"A group of people is walking together.\", \"explanation\": \"The group is engaged in a shared activity, likely a social event or outing.\"}"
+    },
+    {
+      "sample_id": "25d380a7d94617c03eadbbc520ad720eb0fd0425b51bd0e7e02da1cb67a929b2",
+      "error": "Invalid participant association",
+      "raw_response": "{\"active_group\": true, \"interaction_type\": \"group_activity\", \"people_count\": 5, \"interactions\": [{\"type\": \"group_activity\", \"participants\": [\"Agent1\", \"Agent2\", \"Agent3\", \"Agent4\", \"Agent5\"], \"uncertain\": false}], \"caption\": \"A group of people is walking together.\", \"explanation\": \"The individuals are moving in the same direction and appear to be part of a coordinated activity.\"}"
+    },
+    {
+      "sample_id": "cc9428506ba6dd09c8bae5197a2a66a6c30b428f20badc917552a3a4e028bcf9",
+      "error": "Invalid participant association",
+      "raw_response": "{\"active_group\": true, \"interaction_type\": \"group_activity\", \"people_count\": 4, \"interactions\": [{\"type\": \"group_activity\", \"participants\": [\"Agent1\", \"Agent2\", \"Agent3\", \"Agent4\"], \"uncertain\": false}], \"caption\": \"A group of people is engaged in a group activity.\", \"explanation\": \"The individuals are standing close together and appear to be participating in a coordinated activity.\"}"
+    },
+    {
+      "sample_id": "a970dd109bdbdebf683a68d6991ed9317fb311531b26ea880b64820fc01b26fd",
+      "error": "Invalid participant association",
+      "raw_response": "{\"active_group\": true, \"interaction_type\": \"group_activity\", \"people_count\": 2, \"interactions\": [{\"type\": \"conversation\", \"participants\": [\"Agent1\", \"Agent2\"], \"uncertain\": false}], \"caption\": \"A group of people engaged in a conversation.\", \"explanation\": \"The individuals are walking together and appear to be in a conversation.\"}"
+    },
+    {
+      "sample_id": "ff02d127170911c6633d2161edb39cf02910c3ce6e0cb66059d11d4b3a55b320",
+      "error": "Invalid group type",
+      "raw_response": "{\"active_group\": true, \"interaction_type\": \"group_activity\", \"people_count\": 5, \"interactions\": [{\"type\": \"walking\", \"participants\": [\"Agent1\", \"Agent2\", \"Agent3\", \"Agent4\", \"Agent5\"], \"uncertain\": false}], \"caption\": \"A group of people is walking together.\", \"explanation\": \"The individuals are moving in the same direction and are in close proximity to each other.\"}"
+    },
+    {
+      "sample_id": "668de06e110fe388fe0bc136d47fe6eef05015360e6295ff762c579a717e93de",
+      "error": "Resolved group must represent at least two people",
+      "raw_response": "{\"active_group\": true, \"interaction_type\": \"group_activity\", \"people_count\": 6, \"interactions\": [{\"type\": \"conversation\", \"participants\": [\"Agent1\", \"Agent2\"], \"uncertain\": false}, {\"type\": \"conversation\", \"participants\": [\"Agent3\", \"Agent4\"], \"uncertain\": false}, {\"type\": \"conversation\", \"participants\": [\"Agent5\"], \"uncertain\": false}], \"caption\": \"A group of people is walking together at an outdoor event.\", \"explanation\": \"The individuals are engaged in a shared activity, indicating a group interaction.\"}"
+    },
+    {
+      "sample_id": "d1398f85725425c092664c258a1a8572871fef6c7d75c89859fc234bdbeb6c32",
+      "error": "Invalid participant association",
+      "raw_response": "{\"active_group\": true, \"interaction_type\": \"group_activity\", \"people_count\": 10, \"interactions\": [{\"type\": \"conversation\", \"participants\": [\"Agent1\", \"Agent2\"], \"uncertain\": false}], \"caption\": \"A group of people is engaged in a conversation.\", \"explanation\": \"The participants are facing each other and appear to be in a discussion.\"}"
+    },
+    {
+      "sample_id": "580bfa2b4dbf2eb334e7070028f8b2ef0c9b02b5b1a05e5b14d4f01053644df9",
+      "error": "Resolved group must represent at least two people",
+      "raw_response": "{\"active_group\": true, \"interaction_type\": \"group_activity\", \"people_count\": 10, \"interactions\": [{\"type\": \"conversation\", \"participants\": [\"Agent1\", \"Agent2\"], \"uncertain\": false}, {\"type\": \"conversation\", \"participants\": [\"Agent3\", \"Agent4\"], \"uncertain\": false}, {\"type\": \"conversation\", \"participants\": [\"Agent5\"], \"uncertain\": false}], \"caption\": \"A group of people is walking together in a public area.\", \"explanation\": \"The image shows a group of people walking in a public area, engaged in conversation.\"}"
+    },
+    {
+      "sample_id": "2bc6567ca16e209c0836685339e0ef17b890cfc3e322e7a776933b20f3e9f630",
+      "error": "Invalid participant association",
+      "raw_response": "{\"active_group\": true, \"interaction_type\": \"group_activity\", \"people_count\": 5, \"interactions\": [{\"type\": \"conversation\", \"participants\": [\"Agent1\", \"Agent2\", \"Agent3\", \"Agent4\", \"Agent5\"], \"uncertain\": false}], \"caption\": \"A group of people is walking together on a sidewalk.\", \"explanation\": \"The group is engaged in a shared activity, likely a conversation, as they walk together.\"}"
+    },
+    {
+      "sample_id": "89ea192af5d744bda521531cee343ef3f05eac907e68c44e6e4f53678d307f89",
+      "error": "Invalid participant association",
+      "raw_response": "{\"active_group\": true, \"interaction_type\": \"group_activity\", \"people_count\": 2, \"interactions\": [{\"type\": \"group_activity\", \"participants\": [\"Agent1\", \"Agent2\"], \"uncertain\": false}], \"caption\": \"Two people are engaged in a group activity.\", \"explanation\": \"The individuals are walking together, suggesting a shared purpose or activity.\"}"
+    },
+    {
+      "sample_id": "27fe518942cf57a3abf385e855b28d14cfad8cf32b7ce3d26e163a66503e0d23",
+      "error": "Invalid participant association",
+      "raw_response": "{\"active_group\": true, \"interaction_type\": \"group_activity\", \"people_count\": 2, \"interactions\": [{\"type\": \"conversation\", \"participants\": [\"Agent1\", \"Agent2\"], \"uncertain\": false}], \"caption\": \"Two people engage in a conversation on a sidewalk.\", \"explanation\": \"The individuals are walking side by side and appear to be engaged in a discussion.\"}"
+    },
+    {
+      "sample_id": "785193b914ccce0690ed584927385b5ba19ece5317e3052945573d9c6f8bcaec",
+      "error": "Invalid participant association",
+      "raw_response": "{\"active_group\": true, \"interaction_type\": \"group_activity\", \"people_count\": 4, \"interactions\": [{\"type\": \"conversation\", \"participants\": [\"Agent1\", \"Agent2\", \"Agent3\", \"Agent4\"], \"uncertain\": false}], \"caption\": \"A group of people is walking together on a brick path.\", \"explanation\": \"The individuals are engaged in a shared activity, likely a conversation, as they walk down the path.\"}"
+    },
+    {
+      "sample_id": "ae6fa8ffb3e7ff28b393c060d6221330fc09eda4d0b08d57c193da55611135d6",
+      "error": "Invalid participant association",
+      "raw_response": "{\"active_group\": true, \"interaction_type\": \"group_activity\", \"people_count\": 5, \"interactions\": [{\"type\": \"conversation\", \"participants\": [\"Agent1\", \"Agent2\", \"Agent3\", \"Agent4\", \"Agent5\"], \"uncertain\": false}], \"caption\": \"A group of people is walking together on a sidewalk.\", \"explanation\": \"The individuals are engaged in a shared activity, likely a conversation, as they walk down the sidewalk.\"}"
+    },
+    {
+      "sample_id": "1a8f2a5900be75227e631a7092fbcc2256f21e976a2451ace1121281db01fb73",
+      "error": "Invalid participant association",
+      "raw_response": "{\"active_group\": true, \"interaction_type\": \"group_activity\", \"people_count\": 6, \"interactions\": [{\"type\": \"conversation\", \"participants\": [\"Agent1\", \"Agent2\", \"Agent3\", \"Agent4\", \"Agent5\", \"Agent6\"], \"uncertain\": false}], \"caption\": \"A group of people is engaged in a conversation on a brick pathway.\", \"explanation\": \"The group is actively interacting with each other, suggesting a shared activity or discussion.\"}"
+    },
+    {
+      "sample_id": "46742ee797d5dcfd63dc962c26db2355a606dc9afcfd322a1bcedd0fb849147a",
+      "error": "Invalid participant association",
+      "raw_response": "{\"active_group\": true, \"interaction_type\": \"group_activity\", \"people_count\": 2, \"interactions\": [{\"type\": \"group_activity\", \"participants\": [\"Agent1\", \"Agent2\"], \"uncertain\": false}], \"caption\": \"Two people are engaged in a group activity.\", \"explanation\": \"The individuals are walking together on a brick pathway, suggesting a shared purpose or activity.\"}"
+    },
+    {
+      "sample_id": "e68b041f37ea8fa1965cc839f61924034ec2e85c0c88684fddd65d225ea49797",
+      "error": "Invalid participant association",
+      "raw_response": "{\"active_group\": true, \"interaction_type\": \"group_activity\", \"people_count\": 2, \"interactions\": [{\"type\": \"group_activity\", \"participants\": [\"Agent1\", \"Agent2\"], \"uncertain\": false}], \"caption\": \"Two people are engaged in a group activity.\", \"explanation\": \"The individuals are walking together and appear to be participating in a shared activity.\"}"
+    },
+    {
+      "sample_id": "b62021ca863216a33a069d6c32ac225775bea8a1f55ef3d9e5b7e7249a26a545",
+      "error": "Invalid participant association",
+      "raw_response": "{\"active_group\": true, \"interaction_type\": \"group_activity\", \"people_count\": 5, \"interactions\": [{\"type\": \"conversation\", \"participants\": [\"Agent1\", \"Agent2\", \"Agent3\", \"Agent4\", \"Agent5\"], \"uncertain\": false}], \"caption\": \"A group of people is walking together on a sidewalk.\", \"explanation\": \"The group is engaged in a shared activity, likely a conversation, as they walk together.\"}"
+    },
+    {
+      "sample_id": "61ea39f62e833b2c4a7f7dd8e35e6cd0f48e4edd03dcead453e6da9a70942de5",
+      "error": "Invalid group type",
+      "raw_response": "{\"active_group\": true, \"interaction_type\": \"group_activity\", \"people_count\": 3, \"interactions\": [{\"type\": \"walking\", \"participants\": [\"Agent1\", \"Agent2\"], \"uncertain\": false}], \"caption\": \"A group of people is walking together on the sidewalk.\", \"explanation\": \"The individuals are moving in the same direction and are in close proximity to each other.\"}"
+    },
+    {
+      "sample_id": "388e0e0dc946ca873c37e0c880ed59fcece9d7087d26946aa62ee5f4b5492e1e",
+      "error": "Invalid participant association",
+      "raw_response": "{\"active_group\": true, \"interaction_type\": \"group_activity\", \"people_count\": 5, \"interactions\": [{\"type\": \"group_activity\", \"participants\": [\"Agent1\", \"Agent2\", \"Agent3\", \"Agent4\", \"Agent5\"], \"uncertain\": false}], \"caption\": \"A group of people is walking together.\", \"explanation\": \"The individuals are moving in the same direction and appear to be engaged in a shared activity.\"}"
+    },
+    {
+      "sample_id": "b11a2b4bbb4f99a55b67758516becc6951b25844d471c5b11f0af09f42872392",
+      "error": "Resolved group must represent at least two people",
+      "raw_response": "{\"active_group\": true, \"interaction_type\": \"group_activity\", \"people_count\": 6, \"interactions\": [{\"type\": \"conversation\", \"participants\": [\"Agent1\", \"Agent2\"], \"uncertain\": false}, {\"type\": \"conversation\", \"participants\": [\"Agent3\", \"Agent4\"], \"uncertain\": false}, {\"type\": \"conversation\", \"participants\": [\"Agent5\"], \"uncertain\": false}], \"caption\": \"A group of people is walking together in a public space.\", \"explanation\": \"The image shows a group of people walking in a public space, engaged in conversation.\"}"
+    },
+    {
+      "sample_id": "5373374c00731f7ded702da2fd99d62bfbd2df30f5d610ba33380ebe58e2e1af",
+      "error": "Resolved group must represent at least two people",
+      "raw_response": "{\"active_group\": true, \"interaction_type\": \"group_activity\", \"people_count\": 10, \"interactions\": [{\"type\": \"conversation\", \"participants\": [\"Agent1\", \"Agent2\"], \"uncertain\": false}, {\"type\": \"conversation\", \"participants\": [\"Agent3\", \"Agent4\"], \"uncertain\": false}, {\"type\": \"conversation\", \"participants\": [\"Agent5\"], \"uncertain\": false}], \"caption\": \"A group of people is walking together.\", \"explanation\": \"The individuals are engaged in a shared activity, indicating a group interaction.\"}"
+    },
+    {
+      "sample_id": "136daa2738cb3df970178c546d8433fc855f5eb02bc2f268ca83fbba3905ca10",
+      "error": "Invalid participant association",
+      "raw_response": "{\"active_group\": true, \"interaction_type\": \"group_activity\", \"people_count\": 5, \"interactions\": [{\"type\": \"group_activity\", \"participants\": [\"Agent1\", \"Agent2\", \"Agent3\", \"Agent4\", \"Agent5\"], \"uncertain\": false}], \"caption\": \"A group of people is engaged in a shared activity.\", \"explanation\": \"The individuals are standing close together, suggesting a collective purpose or task.\"}"
+    },
+    {
+      "sample_id": "d95b2622afe7130388177cd682416afb8ac2d00004a1ef296c8a017426265176",
+      "error": "Invalid participant association",
+      "raw_response": "{\"active_group\": true, \"interaction_type\": \"group_activity\", \"people_count\": 5, \"interactions\": [{\"type\": \"group_activity\", \"participants\": [\"Agent1\", \"Agent2\", \"Agent3\", \"Agent4\", \"Agent5\"], \"uncertain\": false}], \"caption\": \"A group of people is engaged in a shared activity.\", \"explanation\": \"The individuals are standing close together and appear to be participating in a coordinated activity.\"}"
+    },
+    {
+      "sample_id": "58d44dd6404dd6b23eac575ffed7cc07c26fe4a2b3d0e3fc2b5863b30d6436e5",
+      "error": "Invalid participant association",
+      "raw_response": "{\"active_group\": true, \"interaction_type\": \"group_activity\", \"people_count\": 7, \"interactions\": [{\"type\": \"conversation\", \"participants\": [\"Agent1\", \"Agent2\", \"Agent3\", \"Agent4\", \"Agent5\", \"Agent6\", \"Agent7\"], \"uncertain\": false}], \"caption\": \"A group of people is engaged in a conversation.\", \"explanation\": \"The group is standing together and appears to be having a discussion.\"}"
+    },
+    {
+      "sample_id": "db13b085e6ccd21a09600c0587d9acc4aeb6f854838fdd974ffe8d0aee4e0fa0",
+      "error": "Invalid participant association",
+      "raw_response": "{\"active_group\":true,\"interaction_type\":\"group_activity\",\"people_count\":10,\"interactions\":[{\"type\":\"conversation\",\"participants\":[\"Agent1\",\"Agent2\"],\"uncertain\":false}],\"caption\":\"A group of people is engaged in a conversation on a path surrounded by trees.\",\"explanation\":\"The image shows a group of people walking together on a path, indicating a shared activity or conversation.\"}"
+    },
+    {
+      "sample_id": "6c649f32383ac7c04bd6994898529c1c4beb0ed62bcc541bd943bcf8e8bbf2ae",
+      "error": "Invalid participant association",
+      "raw_response": "{\"active_group\": true, \"interaction_type\": \"group_activity\", \"people_count\": 4, \"interactions\": [{\"type\": \"conversation\", \"participants\": [\"Agent1\", \"Agent2\"], \"uncertain\": false}], \"caption\": \"A group of people is walking together on a path.\", \"explanation\": \"The individuals are engaged in a shared activity, indicating a group interaction.\"}"
+    },
+    {
+      "sample_id": "f263145172f9ce5ab374db93b01b5e2f24be12d6c88b5b85db2275a78192e368",
+      "error": "Resolved group must represent at least two people",
+      "raw_response": "{\"active_group\": true, \"interaction_type\": \"group_activity\", \"people_count\": 10, \"interactions\": [{\"type\": \"conversation\", \"participants\": [\"Agent1\", \"Agent2\"], \"uncertain\": false}, {\"type\": \"conversation\", \"participants\": [\"Agent3\", \"Agent4\"], \"uncertain\": false}, {\"type\": \"conversation\", \"participants\": [\"Agent5\"], \"uncertain\": false}], \"caption\": \"A group of people is walking together.\", \"explanation\": \"The individuals are engaged in a shared activity, indicating a group interaction.\"}"
+    },
+    {
+      "sample_id": "2dee24a907dc31cf82a4fecf8cb24204545bf06c905da10e8eed6c542ad7afd2",
+      "error": "Resolved group must represent at least two people",
+      "raw_response": "{\"active_group\": true, \"interaction_type\": \"group_activity\", \"people_count\": 10, \"interactions\": [{\"type\": \"conversation\", \"participants\": [\"Agent1\", \"Agent2\"], \"uncertain\": false}, {\"type\": \"conversation\", \"participants\": [\"Agent3\", \"Agent4\"], \"uncertain\": false}, {\"type\": \"conversation\", \"participants\": [\"Agent5\"], \"uncertain\": false}], \"caption\": \"A group of people is walking together in a public space.\", \"explanation\": \"The image shows a group of people walking in a public area, engaged in conversation.\"}"
+    },
+    {
+      "sample_id": "720355eb026976354c977543c69766e6710fe569083f7a062996bdf363f192f8",
+      "error": "Invalid participant association",
+      "raw_response": "{\"active_group\":true,\"interaction_type\":\"group_activity\",\"people_count\":5,\"interactions\":[{\"type\":\"conversation\",\"participants\":[\"Agent1\",\"Agent2\"],\"uncertain\":false}],\"caption\":\"A group of people is engaged in a conversation on a pathway.\",\"explanation\":\"The individuals are facing each other and appear to be in a discussion.\"}"
+    },
+    {
+      "sample_id": "6b2aa0c0a6754685842b97fd94d9ebc00b80cdd3585d2f1d03ec0382eeaeb3d0",
+      "error": "Resolved group must represent at least two people",
+      "raw_response": "{\"active_group\": true, \"interaction_type\": \"group_activity\", \"people_count\": 10, \"interactions\": [{\"type\": \"conversation\", \"participants\": [\"Agent1\", \"Agent2\"], \"uncertain\": false}, {\"type\": \"conversation\", \"participants\": [\"Agent3\", \"Agent4\"], \"uncertain\": false}, {\"type\": \"conversation\", \"participants\": [\"Agent5\"], \"uncertain\": false}], \"caption\": \"A group of people is walking together on a path.\", \"explanation\": \"The image shows a group of people walking on a path, indicating a shared activity.\"}"
+    },
+    {
+      "sample_id": "e651b4f5cbbba7fc318db62d9ff82235fcda315ae39b6b843fc681e4ead5d9e1",
+      "error": "Invalid participant association",
+      "raw_response": "{\"active_group\": true, \"interaction_type\": \"group_activity\", \"people_count\": 6, \"interactions\": [{\"type\": \"conversation\", \"participants\": [\"Agent1\", \"Agent2\", \"Agent3\", \"Agent4\", \"Agent5\", \"Agent6\"], \"uncertain\": false}], \"caption\": \"A group of people is engaged in a conversation on a path.\", \"explanation\": \"The group is actively interacting with each other, suggesting a shared activity or discussion.\"}"
+    },
+    {
+      "sample_id": "638a186e73be0c9eb9c33a93c0f7c79379ce6951f40f849b2ceb7181d006767d",
+      "error": "Resolved group must represent at least two people",
+      "raw_response": "{\"active_group\": true, \"interaction_type\": \"group_activity\", \"people_count\": 10, \"interactions\": [{\"type\": \"conversation\", \"participants\": [\"Agent1\", \"Agent2\"], \"uncertain\": false}, {\"type\": \"conversation\", \"participants\": [\"Agent3\", \"Agent4\"], \"uncertain\": false}, {\"type\": \"conversation\", \"participants\": [\"Agent5\"], \"uncertain\": false}], \"caption\": \"A group of people is walking together on a street.\", \"explanation\": \"The image shows a group of people walking down a street, engaged in conversation.\"}"
+    },
+    {
+      "sample_id": "098315db2775c46d4716ae5be6790cc136fff7532b12e1e6eb81e78cd58f6f46",
+      "error": "Invalid participant association",
+      "raw_response": "{\"active_group\": true, \"interaction_type\": \"group_activity\", \"people_count\": 5, \"interactions\": [{\"type\": \"group_activity\", \"participants\": [\"Agent1\", \"Agent2\", \"Agent3\", \"Agent4\", \"Agent5\"], \"uncertain\": false}], \"caption\": \"A group of people is engaged in a group activity.\", \"explanation\": \"The individuals are standing in a line and appear to be participating in a coordinated activity.\"}"
+    },
+    {
+      "sample_id": "a12b08e513e375edcceb544c74803b8054594aa47eb5b568a79476185afcfb16",
+      "error": "Invalid participant association",
+      "raw_response": "{\"active_group\": true, \"interaction_type\": \"group_activity\", \"people_count\": 2, \"interactions\": [{\"type\": \"conversation\", \"participants\": [\"Agent1\", \"Agent2\"], \"uncertain\": false}], \"caption\": \"Two people engage in a conversation on the sidewalk.\", \"explanation\": \"The individuals are facing each other and appear to be having a discussion.\"}"
+    },
+    {
+      "sample_id": "b1e906cb872e0f4c4bc7a1945d3ff5fc879a29079fd76eb35fdb1d8db6a66576",
+      "error": "Invalid participant association",
+      "raw_response": "{\"active_group\": true, \"interaction_type\": \"group_activity\", \"people_count\": 6, \"interactions\": [{\"type\": \"conversation\", \"participants\": [\"Agent1\", \"Agent2\"], \"uncertain\": false}], \"caption\": \"A group of people is engaged in a conversation.\", \"explanation\": \"The individuals are standing close together and appear to be having a discussion.\"}"
+    },
+    {
+      "sample_id": "ed91547a0594d1eeede59da910a6c3ac9a08f39a599971ae9af09318ed52c2f8",
+      "error": "Invalid participant association",
+      "raw_response": "{\"active_group\": true, \"interaction_type\": \"group_activity\", \"people_count\": 2, \"interactions\": [{\"type\": \"conversation\", \"participants\": [\"Agent1\", \"Agent2\"], \"uncertain\": false}], \"caption\": \"Two people engage in a conversation on the sidewalk.\", \"explanation\": \"The individuals are walking side by side and appear to be engaged in a conversation.\"}"
+    },
+    {
+      "sample_id": "d8640120085b6d68eeb2730f01df632e5e3f58677033399bacbdd05edb4f114a",
+      "error": "Invalid participant association",
+      "raw_response": "{\"active_group\": true, \"interaction_type\": \"group_activity\", \"people_count\": 20, \"interactions\": [{\"type\": \"conversation\", \"participants\": [\"Agent1\", \"Agent2\"], \"uncertain\": false}], \"caption\": \"A group of people is walking together on a street.\", \"explanation\": \"The group is engaged in a shared activity, likely a social event or gathering.\"}"
+    },
+    {
+      "sample_id": "74dd71899add5f8cd3f5fff1b56a953b79f0cc641c7797cac1840b415969e31e",
+      "error": "Invalid participant association",
+      "raw_response": "{\"active_group\": true, \"interaction_type\": \"group_activity\", \"people_count\": 3, \"interactions\": [{\"type\": \"conversation\", \"participants\": [\"Agent1\", \"Agent2\", \"Agent3\"], \"uncertain\": false}], \"caption\": \"A group of three people is engaged in conversation.\", \"explanation\": \"The individuals are standing close together and appear to be having a discussion.\"}"
+    },
+    {
+      "sample_id": "9ac9e05b36b9573585e277d1d65022d2451299b6d0f26e5727d11b3df273f75c",
+      "error": "Invalid participant association",
+      "raw_response": "{\"active_group\": true, \"interaction_type\": \"group_activity\", \"people_count\": 5, \"interactions\": [{\"type\": \"group_activity\", \"participants\": [\"Agent1\", \"Agent2\", \"Agent3\", \"Agent4\", \"Agent5\"], \"uncertain\": false}], \"caption\": \"A group of people is engaged in a group activity.\", \"explanation\": \"The individuals are walking together and appear to be participating in a coordinated activity.\"}"
+    },
+    {
+      "sample_id": "6d1a9be82b6090927fa012d5cf727ba33272fcb1bd7c88bfc8d27d71f1a8d99d",
+      "error": "Invalid participant association",
+      "raw_response": "{\"active_group\": true, \"interaction_type\": \"group_activity\", \"people_count\": 4, \"interactions\": [{\"type\": \"group_activity\", \"participants\": [\"Agent1\", \"Agent2\", \"Agent3\", \"Agent4\"], \"uncertain\": false}], \"caption\": \"A group of people is engaged in a shared activity.\", \"explanation\": \"The individuals are walking together and appear to be participating in a coordinated event or activity.\"}"
+    },
+    {
+      "sample_id": "f3954b9230cd48b6f52e982f6b6adfb7bfd39cd89d4a0b2d494c7ce27052f7e7",
+      "error": "Invalid participant association",
+      "raw_response": "{\"active_group\": true, \"interaction_type\": \"group_activity\", \"people_count\": 8, \"interactions\": [{\"type\": \"conversation\", \"participants\": [\"Agent1\", \"Agent2\"], \"uncertain\": false}], \"caption\": \"A group of people is walking together in a public space.\", \"explanation\": \"The participants are engaged in a shared activity, indicating a group interaction.\"}"
+    },
+    {
+      "sample_id": "a1c5da87fb508ed8ea05de11785ce660d3fdc917728a7968ac731ca999937ff0",
+      "error": "Invalid participant association",
+      "raw_response": "{\"active_group\": true, \"interaction_type\": \"group_activity\", \"people_count\": 5, \"interactions\": [{\"type\": \"group_activity\", \"participants\": [\"Agent1\", \"Agent2\", \"Agent3\", \"Agent4\", \"Agent5\"], \"uncertain\": false}], \"caption\": \"A group of people is walking together.\", \"explanation\": \"The individuals are moving in the same direction and appear to be engaged in a shared activity.\"}"
+    },
+    {
+      "sample_id": "905393fa9b98b089ac312138ebb889e05289acca144f7028fe10c6e84339972f",
+      "error": "Invalid participant association",
+      "raw_response": "{\"active_group\": true, \"interaction_type\": \"group_activity\", \"people_count\": 2, \"interactions\": [{\"type\": \"conversation\", \"participants\": [\"Agent1\", \"Agent2\"], \"uncertain\": false}], \"caption\": \"Two people are engaged in a conversation on the street.\", \"explanation\": \"The individuals are facing each other and appear to be having a discussion.\"}"
+    },
+    {
+      "sample_id": "a8956265807dad3169848386f2f9783d6d8d0e0ed86e373bc25ea7fd501a1a64",
+      "error": "Invalid participant association",
+      "raw_response": "{\"active_group\": true, \"interaction_type\": \"group_activity\", \"people_count\": 8, \"interactions\": [{\"type\": \"conversation\", \"participants\": [\"Agent1\", \"Agent2\", \"Agent3\", \"Agent4\", \"Agent5\", \"Agent6\", \"Agent7\", \"Agent8\"], \"uncertain\": false}], \"caption\": \"A group of people is walking together on a street.\", \"explanation\": \"The group is engaged in a shared activity, likely a conversation or a march.\"}"
+    },
+    {
+      "sample_id": "2f059e8b7ec3c8f8060e5f84aa7e72bba7b23cb3104c087f18dbd091616f5513",
+      "error": "Invalid participant association",
+      "raw_response": "{\"active_group\": true, \"interaction_type\": \"group_activity\", \"people_count\": 5, \"interactions\": [{\"type\": \"conversation\", \"participants\": [\"Agent1\", \"Agent2\", \"Agent3\", \"Agent4\", \"Agent5\"], \"uncertain\": false}], \"caption\": \"A group of people is engaged in a conversation.\", \"explanation\": \"The group is standing together and appears to be having a discussion.\"}"
+    },
+    {
+      "sample_id": "504329dffb6c9fdb68ce43687d418debb45ec814a74c0b6e129b6c497b3a5eaa",
+      "error": "Invalid participant association",
+      "raw_response": "{\"active_group\": true, \"interaction_type\": \"group_activity\", \"people_count\": 5, \"interactions\": [{\"type\": \"conversation\", \"participants\": [\"Agent1\", \"Agent2\"], \"uncertain\": false}], \"caption\": \"A group of people is engaged in a conversation.\", \"explanation\": \"The group is standing together and appears to be having a discussion.\"}"
+    },
+    {
+      "sample_id": "6d0eceab2c21da138782c1c9b1a0ad72992a621ef43312b60f22588d69cd9922",
+      "error": "Invalid participant association",
+      "raw_response": "{\"active_group\": true, \"interaction_type\": \"group_activity\", \"people_count\": 4, \"interactions\": [{\"type\": \"conversation\", \"participants\": [\"Agent1\", \"Agent2\", \"Agent3\", \"Agent4\"], \"uncertain\": false}], \"caption\": \"A group of people is engaged in a conversation.\", \"explanation\": \"The participants are facing each other and appear to be in a discussion.\"}"
+    },
+    {
+      "sample_id": "4370d1e5f827a5e6a26e5e813a2a046d04bbe9c3186e71630f905abfd401fc11",
+      "error": "Invalid participant association",
+      "raw_response": "{\"active_group\": true, \"interaction_type\": \"group_activity\", \"people_count\": 6, \"interactions\": [{\"type\": \"conversation\", \"participants\": [\"Agent1\", \"Agent2\", \"Agent3\", \"Agent4\", \"Agent5\", \"Agent6\"], \"uncertain\": false}], \"caption\": \"A group of people is engaged in a conversation.\", \"explanation\": \"The group is walking together and appears to be having a discussion.\"}"
+    },
+    {
+      "sample_id": "b3a9d075e631b78021d2c51ad27198b0d259300bf28aad3d46e7ebb10274ce9a",
+      "error": "Invalid participant association",
+      "raw_response": "{\"active_group\": true, \"interaction_type\": \"group_activity\", \"people_count\": 10, \"interactions\": [{\"type\": \"conversation\", \"participants\": [\"Agent1\", \"Agent2\", \"Agent3\", \"Agent4\", \"Agent5\", \"Agent6\", \"Agent7\", \"Agent8\", \"Agent9\", \"Agent10\"], \"uncertain\": false}], \"caption\": \"A group of people is walking together on a street.\", \"explanation\": \"The group is moving in the same direction and appears to be engaged in a shared activity.\"}"
+    },
+    {
+      "sample_id": "9df110559d792ecf3c830f5778627191ae075f8cf711b9b49c68f9e7e020210e",
+      "error": "Invalid participant association",
+      "raw_response": "{\"active_group\": true, \"interaction_type\": \"group_activity\", \"people_count\": 10, \"interactions\": [{\"type\": \"conversation\", \"participants\": [\"Agent1\", \"Agent2\"], \"uncertain\": false}], \"caption\": \"A group of people is engaged in a conversation on the street.\", \"explanation\": \"The participants are facing each other and appear to be in a discussion.\"}"
+    },
+    {
+      "sample_id": "9d80c9dcca54569896a441d0b04b8971a048ef01a69f56251a03f5d337a555be",
+      "error": "Invalid participant association",
+      "raw_response": "{\"active_group\": true, \"interaction_type\": \"group_activity\", \"people_count\": 8, \"interactions\": [{\"type\": \"conversation\", \"participants\": [\"Agent1\", \"Agent2\"], \"uncertain\": false}], \"caption\": \"A group of people is walking together.\", \"explanation\": \"The group is engaged in a shared activity, likely a conversation.\"}"
+    },
+    {
+      "sample_id": "e5425733aabef15c136837f20f927bc771dc7d2d0ca2d034dc97b9466a66adbe",
+      "error": "Invalid participant association",
+      "raw_response": "{\"active_group\": true, \"interaction_type\": \"group_activity\", \"people_count\": 20, \"interactions\": [{\"type\": \"conversation\", \"participants\": [\"Agent1\", \"Agent2\"], \"uncertain\": false}], \"caption\": \"A group of people is walking together on a street.\", \"explanation\": \"The image shows a group of people walking in the same direction, indicating a shared activity.\"}"
+    },
+    {
+      "sample_id": "587759647d5a005ea9ab50f157729887b3b7bc73e908ab2485efae1cc4adbdf9",
+      "error": "Invalid participant association",
+      "raw_response": "{\"active_group\": true, \"interaction_type\": \"group_activity\", \"people_count\": 8, \"interactions\": [{\"type\": \"conversation\", \"participants\": [\"Agent1\", \"Agent2\"], \"uncertain\": false}], \"caption\": \"A group of people is engaged in a conversation.\", \"explanation\": \"The participants are standing close together and appear to be having a discussion.\"}"
+    },
+    {
+      "sample_id": "125297cc0747be3780dced4f85b7ae4fa59b6ea08c7230d4bff0f07b3ef17773",
+      "error": "Invalid participant association",
+      "raw_response": "{\"active_group\": true, \"interaction_type\": \"group_activity\", \"people_count\": 6, \"interactions\": [{\"type\": \"group_activity\", \"participants\": [\"Agent2\", \"Agent3\", \"Agent4\", \"Agent5\", \"Agent6\", \"Agent7\"], \"uncertain\": false}], \"caption\": \"A group of people is walking together.\", \"explanation\": \"The individuals are moving in the same direction and appear to be engaged in a shared activity.\"}"
+    },
+    {
+      "sample_id": "2af033a38353a6335437392207a2e6797827354dce2c8a3ff6eb1c07e8d1c992",
+      "error": "Invalid participant association",
+      "raw_response": "{\"active_group\": true, \"interaction_type\": \"group_activity\", \"people_count\": 5, \"interactions\": [{\"type\": \"group_activity\", \"participants\": [\"Agent1\", \"Agent2\", \"Agent3\", \"Agent4\", \"Agent5\"], \"uncertain\": false}], \"caption\": \"A group of people is engaged in a shared activity.\", \"explanation\": \"The individuals are standing together and appear to be participating in a common event or activity.\"}"
+    },
+    {
+      "sample_id": "ddd5b2d647da1afc8f6715d0fbdce429071b16a12ad6f5be459f06c10bec927e",
+      "error": "Resolved group must represent at least two people",
+      "raw_response": "{\"active_group\": true, \"interaction_type\": \"group_activity\", \"people_count\": 10, \"interactions\": [{\"type\": \"conversation\", \"participants\": [\"Agent1\", \"Agent2\"], \"uncertain\": false}, {\"type\": \"conversation\", \"participants\": [\"Agent3\", \"Agent4\"], \"uncertain\": false}, {\"type\": \"conversation\", \"participants\": [\"Agent5\"], \"uncertain\": false}], \"caption\": \"A group of people is walking together in a public space.\", \"explanation\": \"The image shows a group of people walking together, indicating a shared social activity.\"}"
+    },
+    {
+      "sample_id": "69b76be28b0550fb407c82c62f72a9150d0517c96d84a8c9a5796cb916c6c1d1",
+      "error": "Invalid participant association",
+      "raw_response": "{\"active_group\": true, \"interaction_type\": \"group_activity\", \"people_count\": 2, \"interactions\": [{\"type\": \"conversation\", \"participants\": [\"Agent1\", \"Agent2\"], \"uncertain\": false}], \"caption\": \"Two people engage in a conversation on the street.\", \"explanation\": \"The individuals are facing each other and appear to be having a discussion.\"}"
+    },
+    {
+      "sample_id": "80bd06a5464c82dd92f2ecb2cbad9b5eb0ea80167104a7ff13a91ee2365ef965",
+      "error": "Resolved group must represent at least two people",
+      "raw_response": "{\"active_group\": true, \"interaction_type\": \"group_activity\", \"people_count\": 20, \"interactions\": [{\"type\": \"conversation\", \"participants\": [\"Agent1\", \"Agent2\"], \"uncertain\": false}, {\"type\": \"conversation\", \"participants\": [\"Agent3\", \"Agent4\"], \"uncertain\": false}, {\"type\": \"conversation\", \"participants\": [\"Agent5\"], \"uncertain\": false}], \"caption\": \"A group of people is walking together in a street.\", \"explanation\": \"The image shows a group of people walking down a street, engaged in conversation.\"}"
+    },
+    {
+      "sample_id": "1c1ec641dcb6fc847c501009f915b8cfcffcbdb3789e8151e2034e91c5a31e73",
+      "error": "Resolved group must represent at least two people",
+      "raw_response": "{\"active_group\": true, \"interaction_type\": \"group_activity\", \"people_count\": 6, \"interactions\": [{\"type\": \"conversation\", \"participants\": [\"Agent1\", \"Agent2\"], \"uncertain\": false}, {\"type\": \"conversation\", \"participants\": [\"Agent3\", \"Agent4\"], \"uncertain\": false}, {\"type\": \"conversation\", \"participants\": [\"Agent5\"], \"uncertain\": false}], \"caption\": \"A group of people is walking together on a street.\", \"explanation\": \"The individuals are engaged in a shared activity, indicating a group interaction.\"}"
+    }
+  ],
+  "valid_contexts": 584
+}

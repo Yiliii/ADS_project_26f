@@ -1,0 +1,463 @@
+{
+  "schema": "ads-study/2",
+  "methods": {
+    "geometry": {
+      "unique_source_scenes": 16,
+      "coverage": {
+        "decisions": 48,
+        "unresolved_association_scenes": 0,
+        "multiple_eligible_scenes": 36,
+        "waits": 0,
+        "moving_selections": 48,
+        "internal_selected_rule_flags": 0
+      },
+      "metrics": {
+        "selected_acceptability": {
+          "value": 0.5,
+          "n_scenes": 48
+        },
+        "extra_route_effort_vs_known_acceptable_minimum_meters": {
+          "value": 0.0,
+          "n_scenes": 24
+        },
+        "rejection_tp": {
+          "value": 1,
+          "n_scenes": 48
+        },
+        "rejection_fp": {
+          "value": 0,
+          "n_scenes": 48
+        },
+        "rejection_fn": {
+          "value": 0.5,
+          "n_scenes": 48
+        },
+        "preference_satisfaction_given_acceptable_preference": {
+          "value": 0.0,
+          "n_scenes": 16
+        }
+      },
+      "existence": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "participant": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "group": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "requirement": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "rejection": {
+        "tp": 48,
+        "fp": 0,
+        "fn": 24,
+        "precision": 1.0,
+        "recall": 0.6666666666666666,
+        "f1": 0.8
+      },
+      "language": {
+        "caption": {
+          "n": 0,
+          "status": "no_reference_text"
+        },
+        "explanation": {
+          "n": 0,
+          "status": "no_reference_text"
+        }
+      }
+    },
+    "personal": {
+      "unique_source_scenes": 16,
+      "coverage": {
+        "decisions": 48,
+        "unresolved_association_scenes": 0,
+        "multiple_eligible_scenes": 36,
+        "waits": 0,
+        "moving_selections": 48,
+        "internal_selected_rule_flags": 0
+      },
+      "metrics": {
+        "selected_acceptability": {
+          "value": 0.5,
+          "n_scenes": 48
+        },
+        "extra_route_effort_vs_known_acceptable_minimum_meters": {
+          "value": 0.0,
+          "n_scenes": 24
+        },
+        "rejection_tp": {
+          "value": 1,
+          "n_scenes": 48
+        },
+        "rejection_fp": {
+          "value": 0,
+          "n_scenes": 48
+        },
+        "rejection_fn": {
+          "value": 0.5,
+          "n_scenes": 48
+        },
+        "preference_satisfaction_given_acceptable_preference": {
+          "value": 0.0,
+          "n_scenes": 16
+        }
+      },
+      "existence": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "participant": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "group": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "requirement": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "rejection": {
+        "tp": 48,
+        "fp": 0,
+        "fn": 24,
+        "precision": 1.0,
+        "recall": 0.6666666666666666,
+        "f1": 0.8
+      },
+      "language": {
+        "caption": {
+          "n": 0,
+          "status": "no_reference_text"
+        },
+        "explanation": {
+          "n": 0,
+          "status": "no_reference_text"
+        }
+      }
+    },
+    "soft_personalized": {
+      "unique_source_scenes": 16,
+      "coverage": {
+        "decisions": 48,
+        "unresolved_association_scenes": 0,
+        "multiple_eligible_scenes": 36,
+        "waits": 0,
+        "moving_selections": 48,
+        "internal_selected_rule_flags": 8
+      },
+      "metrics": {
+        "selected_acceptability": {
+          "value": 0.5833333333333334,
+          "n_scenes": 48
+        },
+        "extra_route_effort_vs_known_acceptable_minimum_meters": {
+          "value": 0.0,
+          "n_scenes": 28
+        },
+        "rejection_tp": {
+          "value": 1,
+          "n_scenes": 48
+        },
+        "rejection_fp": {
+          "value": 0,
+          "n_scenes": 48
+        },
+        "rejection_fn": {
+          "value": 0.5,
+          "n_scenes": 48
+        },
+        "preference_satisfaction_given_acceptable_preference": {
+          "value": 0.25,
+          "n_scenes": 16
+        }
+      },
+      "existence": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "participant": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "group": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "requirement": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "rejection": {
+        "tp": 48,
+        "fp": 0,
+        "fn": 24,
+        "precision": 1.0,
+        "recall": 0.6666666666666666,
+        "f1": 0.8
+      },
+      "language": {
+        "caption": {
+          "n": 0,
+          "status": "no_reference_text"
+        },
+        "explanation": {
+          "n": 0,
+          "status": "no_reference_text"
+        }
+      }
+    },
+    "strict": {
+      "unique_source_scenes": 16,
+      "coverage": {
+        "decisions": 48,
+        "unresolved_association_scenes": 0,
+        "multiple_eligible_scenes": 30,
+        "waits": 3,
+        "moving_selections": 45,
+        "internal_selected_rule_flags": 0,
+        "wait_reason_no_eligible_moving_route": 3
+      },
+      "metrics": {
+        "selected_acceptability": {
+          "value": 0.75,
+          "n_scenes": 48
+        },
+        "extra_route_effort_vs_known_acceptable_minimum_meters": {
+          "value": 0.0,
+          "n_scenes": 33
+        },
+        "rejection_tp": {
+          "value": 1.25,
+          "n_scenes": 48
+        },
+        "rejection_fp": {
+          "value": 0,
+          "n_scenes": 48
+        },
+        "rejection_fn": {
+          "value": 0.25,
+          "n_scenes": 48
+        },
+        "preference_satisfaction_given_acceptable_preference": {
+          "value": 0.1875,
+          "n_scenes": 16
+        },
+        "unnecessary_wait_rate_given_wait": {
+          "value": 0.0,
+          "n_scenes": 3
+        }
+      },
+      "existence": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "participant": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "group": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "requirement": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "rejection": {
+        "tp": 60,
+        "fp": 0,
+        "fn": 12,
+        "precision": 1.0,
+        "recall": 0.8333333333333334,
+        "f1": 0.9090909090909091
+      },
+      "language": {
+        "caption": {
+          "n": 0,
+          "status": "no_reference_text"
+        },
+        "explanation": {
+          "n": 0,
+          "status": "no_reference_text"
+        }
+      }
+    },
+    "strict_personalized": {
+      "unique_source_scenes": 16,
+      "coverage": {
+        "decisions": 48,
+        "unresolved_association_scenes": 0,
+        "multiple_eligible_scenes": 30,
+        "waits": 3,
+        "moving_selections": 45,
+        "internal_selected_rule_flags": 0,
+        "wait_reason_no_eligible_moving_route": 3
+      },
+      "metrics": {
+        "selected_acceptability": {
+          "value": 0.75,
+          "n_scenes": 48
+        },
+        "extra_route_effort_vs_known_acceptable_minimum_meters": {
+          "value": 0.0,
+          "n_scenes": 33
+        },
+        "rejection_tp": {
+          "value": 1.25,
+          "n_scenes": 48
+        },
+        "rejection_fp": {
+          "value": 0,
+          "n_scenes": 48
+        },
+        "rejection_fn": {
+          "value": 0.25,
+          "n_scenes": 48
+        },
+        "preference_satisfaction_given_acceptable_preference": {
+          "value": 0.25,
+          "n_scenes": 16
+        },
+        "unnecessary_wait_rate_given_wait": {
+          "value": 0.0,
+          "n_scenes": 3
+        }
+      },
+      "existence": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "participant": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "group": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "requirement": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "rejection": {
+        "tp": 60,
+        "fp": 0,
+        "fn": 12,
+        "precision": 1.0,
+        "recall": 0.8333333333333334,
+        "f1": 0.9090909090909091
+      },
+      "language": {
+        "caption": {
+          "n": 0,
+          "status": "no_reference_text"
+        },
+        "explanation": {
+          "n": 0,
+          "status": "no_reference_text"
+        }
+      }
+    }
+  },
+  "annotation_rows": 48,
+  "labeled_scenes": 48,
+  "route_agreement": null,
+  "pooled_pairwise_kappa": null,
+  "agreement_pairs": 0,
+  "decisions_sha256": "aa963a4af52b210e861068b769af8c5b0050b7579b8a5b9bcf1f85d9132ef9ca",
+  "labels_sha256": "59f407b975f751769e7e32c40cbea86677cf62122ecd1efd9cfe1e979093e212",
+  "reviews_sha256": null,
+  "unit": "scene, averaging available reference judgments",
+  "reference_provenance": [
+    "authored"
+  ],
+  "warning": "Reference source is declared, not certified. Dataset agreement is not independent social validity."
+}

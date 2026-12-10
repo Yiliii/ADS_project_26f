@@ -1,0 +1,11 @@
+{
+  "raw_rows": 698,
+  "agents": 1546,
+  "ungrounded_agents": 3,
+  "unknown_engagement": 3,
+  "bearing_conflicts": 152,
+  "unknown_distance": 0,
+  "identical_duplicate_rows_excluded": 20,
+  "unique_images": 678,
+  "included_unique_images": 678
+}

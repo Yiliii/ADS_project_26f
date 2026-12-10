@@ -1,0 +1,87 @@
+{
+  "n": 8,
+  "accuracy": 0.5,
+  "scope": "Authored parser contract cases, not a language generalization result",
+  "cases": [
+    {
+      "id": "spoken_right",
+      "instruction": "I'd rather go around on the right side.",
+      "expected": {
+        "preferred_route": "bypass_right"
+      },
+      "prediction": null,
+      "error": "Could not map that instruction safely. Try one supported preference, for example \"I prefer the right route\" or \"give people more space\".",
+      "exact_supported_fields": false,
+      "latency_s": 0.0003935876302421093
+    },
+    {
+      "id": "spoken_left",
+      "instruction": "Could you pass to the left, please?",
+      "expected": {
+        "preferred_route": "bypass_left"
+      },
+      "prediction": null,
+      "error": "Could not map that instruction safely. Try one supported preference, for example \"I prefer the right route\" or \"give people more space\".",
+      "exact_supported_fields": false,
+      "latency_s": 1.6248784959316254e-05
+    },
+    {
+      "id": "space_idiom",
+      "instruction": "Give pedestrians a little breathing room.",
+      "expected": {
+        "personal_space_buffer_bands": 1
+      },
+      "prediction": null,
+      "error": "Could not map that instruction safely. Try one supported preference, for example \"I prefer the right route\" or \"give people more space\".",
+      "exact_supported_fields": false,
+      "latency_s": 1.155957579612732e-05
+    },
+    {
+      "id": "wait_polite",
+      "instruction": "Please hold here for a moment.",
+      "expected": {
+        "preferred_route": "wait"
+      },
+      "prediction": null,
+      "error": "Could not map that instruction safely. Try one supported preference, for example \"I prefer the right route\" or \"give people more space\".",
+      "exact_supported_fields": false,
+      "latency_s": 1.0517891496419907e-05
+    },
+    {
+      "id": "with_exception",
+      "instruction": "Stay left, except in a crowded room.",
+      "expected": null,
+      "prediction": null,
+      "error": "Conditional preferences are not supported by this profile schema",
+      "exact_supported_fields": true,
+      "latency_s": 5.6461431086063385e-06
+    },
+    {
+      "id": "opposite_sides",
+      "instruction": "Prefer right as well as left.",
+      "expected": null,
+      "prediction": null,
+      "error": "Could not map that instruction safely. Try one supported preference, for example \"I prefer the right route\" or \"give people more space\".",
+      "exact_supported_fields": true,
+      "latency_s": 0.0001234249211847782
+    },
+    {
+      "id": "outside_scope",
+      "instruction": "Speed up once we clear the group.",
+      "expected": null,
+      "prediction": null,
+      "error": "Could not map that instruction safely. Try one supported preference, for example \"I prefer the right route\" or \"give people more space\".",
+      "exact_supported_fields": true,
+      "latency_s": 1.2283213436603546e-05
+    },
+    {
+      "id": "partly_supported",
+      "instruction": "I prefer right and play a chime.",
+      "expected": null,
+      "prediction": null,
+      "error": "Could not map that instruction safely. Try one supported preference, for example \"I prefer the right route\" or \"give people more space\".",
+      "exact_supported_fields": true,
+      "latency_s": 2.2250227630138397e-05
+    }
+  ]
+}

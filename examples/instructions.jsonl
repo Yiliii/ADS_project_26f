@@ -1,0 +1,17 @@
+{"id": "right", "instruction": "I prefer right", "expected": {"preferred_route": "bypass_right"}}
+{"id": "left_paraphrase", "instruction": "I would like to take the left route", "expected": {"preferred_route": "bypass_left"}}
+{"id": "on_right", "instruction": "I prefer passing on the right", "expected": {"preferred_route": "bypass_right"}}
+{"id": "straight", "instruction": "I prefer going forward", "expected": {"preferred_route": "straight"}}
+{"id": "wait", "instruction": "I prefer to wait", "expected": {"preferred_route": "wait"}}
+{"id": "more", "instruction": "Give people more space", "expected": {"personal_space_buffer_bands": 1}}
+{"id": "farther", "instruction": "Please keep farther away from people", "expected": {"personal_space_buffer_bands": 1}}
+{"id": "group_space", "instruction": "Give conversations extra room", "expected": {"interaction_space_buffer_bands": 2}}
+{"id": "less_group", "instruction": "Use less space around groups", "expected": {"interaction_space_buffer_bands": 0}}
+{"id": "combined", "instruction": "I prefer right and give people more space", "expected": {"preferred_route": "bypass_right", "personal_space_buffer_bands": 1}}
+{"id": "conditional", "instruction": "Prefer right unless it interrupts someone", "expected": null}
+{"id": "negated", "instruction": "I do not prefer left", "expected": null}
+{"id": "conflict", "instruction": "I prefer left and right", "expected": null}
+{"id": "unsupported", "instruction": "Do not interrupt conversations", "expected": null}
+{"id": "ambiguous", "instruction": "Be more considerate", "expected": null}
+{"id": "contradictory_space", "instruction": "Give more and less space", "expected": null}
+{"id": "minimum", "instruction": "Give people less space", "expected": null}

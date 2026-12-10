@@ -1,0 +1,12 @@
+{
+  "reports": [
+    "metrics.dataset.json"
+  ],
+  "policy": "Separate reports. Manual labels do not overwrite dataset values. Missing labels are excluded.",
+  "reference_files": {
+    "dataset": {
+      "path": "results/final_study/references/references.dataset.jsonl",
+      "sha256": "4af4f0f404b0a5662f34d76357b191ac06c80e7f3c49dcf5b861d43cfa7db023"
+    }
+  }
+}

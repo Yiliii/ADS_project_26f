@@ -1,0 +1,538 @@
+{
+  "schema": "ads-study/2",
+  "methods": {
+    "geometry": {
+      "unique_source_scenes": 678,
+      "coverage": {
+        "decisions": 678,
+        "unresolved_association_scenes": 130,
+        "multiple_eligible_scenes": 158,
+        "waits": 209,
+        "moving_selections": 469,
+        "internal_selected_rule_flags": 0,
+        "wait_reason_no_eligible_moving_route": 209
+      },
+      "metrics": {
+        "existence_accuracy": {
+          "value": 0.3538230884557721,
+          "n_scenes": 667
+        },
+        "existence_tp": {
+          "value": 0.3538230884557721,
+          "n_scenes": 667
+        },
+        "existence_fp": {
+          "value": 0.3988005997001499,
+          "n_scenes": 667
+        },
+        "existence_fn": {
+          "value": 0.01649175412293853,
+          "n_scenes": 667
+        },
+        "existence_abstention_rate": {
+          "value": 0.24737631184407796,
+          "n_scenes": 667
+        },
+        "action_class_agreement_proxy": {
+          "value": 0.4085545722713864,
+          "n_scenes": 678
+        }
+      },
+      "existence": {
+        "tp": 236,
+        "fp": 266,
+        "fn": 11,
+        "precision": 0.4701195219123506,
+        "recall": 0.9554655870445344,
+        "f1": 0.630173564753004
+      },
+      "participant": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "group": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "requirement": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "rejection": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "language": {
+        "caption": {
+          "n": 678,
+          "bleu1": 0.01405485674380018,
+          "bleu2": 0.006586871384563874,
+          "bleu3": 0.0034842658759519987,
+          "bleu4": 0.001423053503806487,
+          "meteor": 0.08530367960873819,
+          "rougeL_f1": 0.15692811470590118,
+          "implementation": "NLTK corpus BLEU unsmoothed, METEOR best reference, rouge-score best reference",
+          "bertscore_f1": 0.574870190745258,
+          "bert_model": "models/bert-base-uncased"
+        },
+        "explanation": {
+          "n": 678,
+          "bleu1": 0.05634207331341267,
+          "bleu2": 0.01882617922001365,
+          "bleu3": 0.010680645732552637,
+          "bleu4": 0.007416485686214998,
+          "meteor": 0.0663518499671952,
+          "rougeL_f1": 0.12156335056494005,
+          "implementation": "NLTK corpus BLEU unsmoothed, METEOR best reference, rouge-score best reference",
+          "bertscore_f1": 0.5114966412033655,
+          "bert_model": "models/bert-base-uncased"
+        }
+      }
+    },
+    "personal": {
+      "unique_source_scenes": 678,
+      "coverage": {
+        "decisions": 678,
+        "unresolved_association_scenes": 130,
+        "multiple_eligible_scenes": 158,
+        "waits": 209,
+        "moving_selections": 469,
+        "internal_selected_rule_flags": 0,
+        "wait_reason_no_eligible_moving_route": 209
+      },
+      "metrics": {
+        "existence_accuracy": {
+          "value": 0.3538230884557721,
+          "n_scenes": 667
+        },
+        "existence_tp": {
+          "value": 0.3538230884557721,
+          "n_scenes": 667
+        },
+        "existence_fp": {
+          "value": 0.3988005997001499,
+          "n_scenes": 667
+        },
+        "existence_fn": {
+          "value": 0.01649175412293853,
+          "n_scenes": 667
+        },
+        "existence_abstention_rate": {
+          "value": 0.24737631184407796,
+          "n_scenes": 667
+        },
+        "action_class_agreement_proxy": {
+          "value": 0.4085545722713864,
+          "n_scenes": 678
+        }
+      },
+      "existence": {
+        "tp": 236,
+        "fp": 266,
+        "fn": 11,
+        "precision": 0.4701195219123506,
+        "recall": 0.9554655870445344,
+        "f1": 0.630173564753004
+      },
+      "participant": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "group": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "requirement": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "rejection": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "language": {
+        "caption": {
+          "n": 678,
+          "bleu1": 0.01405485674380018,
+          "bleu2": 0.006586871384563874,
+          "bleu3": 0.0034842658759519987,
+          "bleu4": 0.001423053503806487,
+          "meteor": 0.08530367960873819,
+          "rougeL_f1": 0.15692811470590118,
+          "implementation": "NLTK corpus BLEU unsmoothed, METEOR best reference, rouge-score best reference",
+          "bertscore_f1": 0.574870190745258,
+          "bert_model": "models/bert-base-uncased"
+        },
+        "explanation": {
+          "n": 678,
+          "bleu1": 0.05634207331341267,
+          "bleu2": 0.01882617922001365,
+          "bleu3": 0.010680645732552637,
+          "bleu4": 0.007416485686214998,
+          "meteor": 0.0663518499671952,
+          "rougeL_f1": 0.12156335056494005,
+          "implementation": "NLTK corpus BLEU unsmoothed, METEOR best reference, rouge-score best reference",
+          "bertscore_f1": 0.5114966412033655,
+          "bert_model": "models/bert-base-uncased"
+        }
+      }
+    },
+    "soft_personalized": {
+      "unique_source_scenes": 678,
+      "coverage": {
+        "decisions": 678,
+        "unresolved_association_scenes": 130,
+        "multiple_eligible_scenes": 158,
+        "waits": 209,
+        "moving_selections": 469,
+        "internal_selected_rule_flags": 190,
+        "wait_reason_no_eligible_moving_route": 209
+      },
+      "metrics": {
+        "existence_accuracy": {
+          "value": 0.3538230884557721,
+          "n_scenes": 667
+        },
+        "existence_tp": {
+          "value": 0.3538230884557721,
+          "n_scenes": 667
+        },
+        "existence_fp": {
+          "value": 0.3988005997001499,
+          "n_scenes": 667
+        },
+        "existence_fn": {
+          "value": 0.01649175412293853,
+          "n_scenes": 667
+        },
+        "existence_abstention_rate": {
+          "value": 0.24737631184407796,
+          "n_scenes": 667
+        },
+        "action_class_agreement_proxy": {
+          "value": 0.4085545722713864,
+          "n_scenes": 678
+        }
+      },
+      "existence": {
+        "tp": 236,
+        "fp": 266,
+        "fn": 11,
+        "precision": 0.4701195219123506,
+        "recall": 0.9554655870445344,
+        "f1": 0.630173564753004
+      },
+      "participant": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "group": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "requirement": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "rejection": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "language": {
+        "caption": {
+          "n": 678,
+          "bleu1": 0.01405485674380018,
+          "bleu2": 0.006586871384563874,
+          "bleu3": 0.0034842658759519987,
+          "bleu4": 0.001423053503806487,
+          "meteor": 0.08530367960873819,
+          "rougeL_f1": 0.15692811470590118,
+          "implementation": "NLTK corpus BLEU unsmoothed, METEOR best reference, rouge-score best reference",
+          "bertscore_f1": 0.574870190745258,
+          "bert_model": "models/bert-base-uncased"
+        },
+        "explanation": {
+          "n": 678,
+          "bleu1": 0.05634207331341267,
+          "bleu2": 0.01882617922001365,
+          "bleu3": 0.010680645732552637,
+          "bleu4": 0.007416485686214998,
+          "meteor": 0.0663518499671952,
+          "rougeL_f1": 0.12156335056494005,
+          "implementation": "NLTK corpus BLEU unsmoothed, METEOR best reference, rouge-score best reference",
+          "bertscore_f1": 0.5114966412033655,
+          "bert_model": "models/bert-base-uncased"
+        }
+      }
+    },
+    "strict": {
+      "unique_source_scenes": 678,
+      "coverage": {
+        "decisions": 678,
+        "unresolved_association_scenes": 130,
+        "multiple_eligible_scenes": 139,
+        "waits": 384,
+        "moving_selections": 294,
+        "internal_selected_rule_flags": 0,
+        "wait_reason_no_eligible_moving_route": 384
+      },
+      "metrics": {
+        "existence_accuracy": {
+          "value": 0.3538230884557721,
+          "n_scenes": 667
+        },
+        "existence_tp": {
+          "value": 0.3538230884557721,
+          "n_scenes": 667
+        },
+        "existence_fp": {
+          "value": 0.3988005997001499,
+          "n_scenes": 667
+        },
+        "existence_fn": {
+          "value": 0.01649175412293853,
+          "n_scenes": 667
+        },
+        "existence_abstention_rate": {
+          "value": 0.24737631184407796,
+          "n_scenes": 667
+        },
+        "action_class_agreement_proxy": {
+          "value": 0.3480825958702065,
+          "n_scenes": 678
+        }
+      },
+      "existence": {
+        "tp": 236,
+        "fp": 266,
+        "fn": 11,
+        "precision": 0.4701195219123506,
+        "recall": 0.9554655870445344,
+        "f1": 0.630173564753004
+      },
+      "participant": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "group": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "requirement": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "rejection": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "language": {
+        "caption": {
+          "n": 678,
+          "bleu1": 0.01405485674380018,
+          "bleu2": 0.006586871384563874,
+          "bleu3": 0.0034842658759519987,
+          "bleu4": 0.001423053503806487,
+          "meteor": 0.08530367960873819,
+          "rougeL_f1": 0.15692811470590118,
+          "implementation": "NLTK corpus BLEU unsmoothed, METEOR best reference, rouge-score best reference",
+          "bertscore_f1": 0.574870190745258,
+          "bert_model": "models/bert-base-uncased"
+        },
+        "explanation": {
+          "n": 678,
+          "bleu1": 0.05634207331341267,
+          "bleu2": 0.01882617922001365,
+          "bleu3": 0.010680645732552637,
+          "bleu4": 0.007416485686214998,
+          "meteor": 0.0663518499671952,
+          "rougeL_f1": 0.12156335056494005,
+          "implementation": "NLTK corpus BLEU unsmoothed, METEOR best reference, rouge-score best reference",
+          "bertscore_f1": 0.5114966412033655,
+          "bert_model": "models/bert-base-uncased"
+        }
+      }
+    },
+    "strict_personalized": {
+      "unique_source_scenes": 678,
+      "coverage": {
+        "decisions": 678,
+        "unresolved_association_scenes": 130,
+        "multiple_eligible_scenes": 139,
+        "waits": 384,
+        "moving_selections": 294,
+        "internal_selected_rule_flags": 0,
+        "wait_reason_no_eligible_moving_route": 384
+      },
+      "metrics": {
+        "existence_accuracy": {
+          "value": 0.3538230884557721,
+          "n_scenes": 667
+        },
+        "existence_tp": {
+          "value": 0.3538230884557721,
+          "n_scenes": 667
+        },
+        "existence_fp": {
+          "value": 0.3988005997001499,
+          "n_scenes": 667
+        },
+        "existence_fn": {
+          "value": 0.01649175412293853,
+          "n_scenes": 667
+        },
+        "existence_abstention_rate": {
+          "value": 0.24737631184407796,
+          "n_scenes": 667
+        },
+        "action_class_agreement_proxy": {
+          "value": 0.3480825958702065,
+          "n_scenes": 678
+        }
+      },
+      "existence": {
+        "tp": 236,
+        "fp": 266,
+        "fn": 11,
+        "precision": 0.4701195219123506,
+        "recall": 0.9554655870445344,
+        "f1": 0.630173564753004
+      },
+      "participant": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "group": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "requirement": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "rejection": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "language": {
+        "caption": {
+          "n": 678,
+          "bleu1": 0.01405485674380018,
+          "bleu2": 0.006586871384563874,
+          "bleu3": 0.0034842658759519987,
+          "bleu4": 0.001423053503806487,
+          "meteor": 0.08530367960873819,
+          "rougeL_f1": 0.15692811470590118,
+          "implementation": "NLTK corpus BLEU unsmoothed, METEOR best reference, rouge-score best reference",
+          "bertscore_f1": 0.574870190745258,
+          "bert_model": "models/bert-base-uncased"
+        },
+        "explanation": {
+          "n": 678,
+          "bleu1": 0.05634207331341267,
+          "bleu2": 0.01882617922001365,
+          "bleu3": 0.010680645732552637,
+          "bleu4": 0.007416485686214998,
+          "meteor": 0.0663518499671952,
+          "rougeL_f1": 0.12156335056494005,
+          "implementation": "NLTK corpus BLEU unsmoothed, METEOR best reference, rouge-score best reference",
+          "bertscore_f1": 0.5114966412033655,
+          "bert_model": "models/bert-base-uncased"
+        }
+      }
+    }
+  },
+  "annotation_rows": 678,
+  "labeled_scenes": 678,
+  "route_agreement": null,
+  "pooled_pairwise_kappa": null,
+  "agreement_pairs": 0,
+  "decisions_sha256": "ce55d56fb3d6699172e28e93f6c3cc781683df1fdb26b1e96f45b628edb57927",
+  "labels_sha256": "4af4f0f404b0a5662f34d76357b191ac06c80e7f3c49dcf5b861d43cfa7db023",
+  "reviews_sha256": null,
+  "unit": "scene, averaging available reference judgments",
+  "reference_provenance": [
+    "dataset"
+  ],
+  "warning": "Reference source is declared, not certified. Dataset agreement is not independent social validity."
+}

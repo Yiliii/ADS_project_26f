@@ -1,0 +1,252 @@
+{
+  "n": 17,
+  "accuracy": 1,
+  "scope": "Authored parser contract cases, not a language generalization result",
+  "cases": [
+    {
+      "id": "right",
+      "instruction": "I prefer right",
+      "expected": {
+        "preferred_route": "bypass_right"
+      },
+      "prediction": {
+        "preferred_route": "bypass_right",
+        "personal_space_buffer_bands": 0,
+        "interaction_space_buffer_bands": 1,
+        "interpretation": [
+          "prefer bypass_right in the current Interaction_Type|Crowd Density context"
+        ]
+      },
+      "error": null,
+      "exact_supported_fields": true,
+      "latency_s": 0.0007966221310198307
+    },
+    {
+      "id": "left_paraphrase",
+      "instruction": "I would like to take the left route",
+      "expected": {
+        "preferred_route": "bypass_left"
+      },
+      "prediction": {
+        "preferred_route": "bypass_left",
+        "personal_space_buffer_bands": 0,
+        "interaction_space_buffer_bands": 1,
+        "interpretation": [
+          "prefer bypass_left in the current Interaction_Type|Crowd Density context"
+        ]
+      },
+      "error": null,
+      "exact_supported_fields": true,
+      "latency_s": 2.622511237859726e-05
+    },
+    {
+      "id": "on_right",
+      "instruction": "I prefer passing on the right",
+      "expected": {
+        "preferred_route": "bypass_right"
+      },
+      "prediction": {
+        "preferred_route": "bypass_right",
+        "personal_space_buffer_bands": 0,
+        "interaction_space_buffer_bands": 1,
+        "interpretation": [
+          "prefer bypass_right in the current Interaction_Type|Crowd Density context"
+        ]
+      },
+      "error": null,
+      "exact_supported_fields": true,
+      "latency_s": 1.6440637409687042e-05
+    },
+    {
+      "id": "straight",
+      "instruction": "I prefer going forward",
+      "expected": {
+        "preferred_route": "straight"
+      },
+      "prediction": {
+        "preferred_route": "straight",
+        "personal_space_buffer_bands": 0,
+        "interaction_space_buffer_bands": 1,
+        "interpretation": [
+          "prefer straight in the current Interaction_Type|Crowd Density context"
+        ]
+      },
+      "error": null,
+      "exact_supported_fields": true,
+      "latency_s": 1.2763775885105133e-05
+    },
+    {
+      "id": "wait",
+      "instruction": "I prefer to wait",
+      "expected": {
+        "preferred_route": "wait"
+      },
+      "prediction": {
+        "preferred_route": "wait",
+        "personal_space_buffer_bands": 0,
+        "interaction_space_buffer_bands": 1,
+        "interpretation": [
+          "prefer wait in the current Interaction_Type|Crowd Density context"
+        ]
+      },
+      "error": null,
+      "exact_supported_fields": true,
+      "latency_s": 1.0625924915075302e-05
+    },
+    {
+      "id": "more",
+      "instruction": "Give people more space",
+      "expected": {
+        "personal_space_buffer_bands": 1
+      },
+      "prediction": {
+        "preferred_route": null,
+        "personal_space_buffer_bands": 1,
+        "interaction_space_buffer_bands": 1,
+        "interpretation": [
+          "set personal_space_buffer_bands to 1"
+        ]
+      },
+      "error": null,
+      "exact_supported_fields": true,
+      "latency_s": 0.00010347086936235428
+    },
+    {
+      "id": "farther",
+      "instruction": "Please keep farther away from people",
+      "expected": {
+        "personal_space_buffer_bands": 1
+      },
+      "prediction": {
+        "preferred_route": null,
+        "personal_space_buffer_bands": 1,
+        "interaction_space_buffer_bands": 1,
+        "interpretation": [
+          "set personal_space_buffer_bands to 1"
+        ]
+      },
+      "error": null,
+      "exact_supported_fields": true,
+      "latency_s": 1.5666242688894272e-05
+    },
+    {
+      "id": "group_space",
+      "instruction": "Give conversations extra room",
+      "expected": {
+        "interaction_space_buffer_bands": 2
+      },
+      "prediction": {
+        "preferred_route": null,
+        "personal_space_buffer_bands": 0,
+        "interaction_space_buffer_bands": 2,
+        "interpretation": [
+          "set interaction_space_buffer_bands to 2"
+        ]
+      },
+      "error": null,
+      "exact_supported_fields": true,
+      "latency_s": 1.1663883924484253e-05
+    },
+    {
+      "id": "less_group",
+      "instruction": "Use less space around groups",
+      "expected": {
+        "interaction_space_buffer_bands": 0
+      },
+      "prediction": {
+        "preferred_route": null,
+        "personal_space_buffer_bands": 0,
+        "interaction_space_buffer_bands": 0,
+        "interpretation": [
+          "set interaction_space_buffer_bands to 0"
+        ]
+      },
+      "error": null,
+      "exact_supported_fields": true,
+      "latency_s": 1.1227093636989594e-05
+    },
+    {
+      "id": "combined",
+      "instruction": "I prefer right and give people more space",
+      "expected": {
+        "preferred_route": "bypass_right",
+        "personal_space_buffer_bands": 1
+      },
+      "prediction": {
+        "preferred_route": "bypass_right",
+        "personal_space_buffer_bands": 1,
+        "interaction_space_buffer_bands": 1,
+        "interpretation": [
+          "prefer bypass_right in the current Interaction_Type|Crowd Density context",
+          "set personal_space_buffer_bands to 1"
+        ]
+      },
+      "error": null,
+      "exact_supported_fields": true,
+      "latency_s": 2.7919188141822815e-05
+    },
+    {
+      "id": "conditional",
+      "instruction": "Prefer right unless it interrupts someone",
+      "expected": null,
+      "prediction": null,
+      "error": "Conditional preferences are not supported by this profile schema",
+      "exact_supported_fields": true,
+      "latency_s": 5.914364010095596e-06
+    },
+    {
+      "id": "negated",
+      "instruction": "I do not prefer left",
+      "expected": null,
+      "prediction": null,
+      "error": "Negated route preferences need an explicit supported positive preference",
+      "exact_supported_fields": true,
+      "latency_s": 5.485024303197861e-06
+    },
+    {
+      "id": "conflict",
+      "instruction": "I prefer left and right",
+      "expected": null,
+      "prediction": null,
+      "error": "Could not map that instruction safely. Try one supported preference, for example \"I prefer the right route\" or \"give people more space\".",
+      "exact_supported_fields": true,
+      "latency_s": 1.985998824238777e-05
+    },
+    {
+      "id": "unsupported",
+      "instruction": "Do not interrupt conversations",
+      "expected": null,
+      "prediction": null,
+      "error": "Could not map that instruction safely. Try one supported preference, for example \"I prefer the right route\" or \"give people more space\".",
+      "exact_supported_fields": true,
+      "latency_s": 1.0978896170854568e-05
+    },
+    {
+      "id": "ambiguous",
+      "instruction": "Be more considerate",
+      "expected": null,
+      "prediction": null,
+      "error": "Could not map that instruction safely. Try one supported preference, for example \"I prefer the right route\" or \"give people more space\".",
+      "exact_supported_fields": true,
+      "latency_s": 6.760936230421066e-06
+    },
+    {
+      "id": "contradictory_space",
+      "instruction": "Give more and less space",
+      "expected": null,
+      "prediction": null,
+      "error": "Could not map that instruction safely. Try one supported preference, for example \"I prefer the right route\" or \"give people more space\".",
+      "exact_supported_fields": true,
+      "latency_s": 1.0116957128047943e-05
+    },
+    {
+      "id": "minimum",
+      "instruction": "Give people less space",
+      "expected": null,
+      "prediction": null,
+      "error": "personal_space_buffer_bands is already at its minimum supported value (0).",
+      "exact_supported_fields": true,
+      "latency_s": 9.77376475930214e-06
+    }
+  ]
+}

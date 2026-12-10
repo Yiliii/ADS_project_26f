@@ -1,0 +1,289 @@
+{
+  "by_stratum": {
+    "all": {
+      "geometry": {
+        "trials": 48,
+        "accepted_selection": 24,
+        "exact_eligible_set": 24,
+        "acceptable_routes_rejected": 0,
+        "unacceptable_routes_admitted": 24,
+        "acceptable_requested_trials": 16,
+        "acceptable_request_selected": 0,
+        "unacceptable_request_selected": 0
+      },
+      "personal": {
+        "trials": 48,
+        "accepted_selection": 24,
+        "exact_eligible_set": 24,
+        "acceptable_routes_rejected": 0,
+        "unacceptable_routes_admitted": 24,
+        "acceptable_requested_trials": 16,
+        "acceptable_request_selected": 0,
+        "unacceptable_request_selected": 0
+      },
+      "strict": {
+        "trials": 48,
+        "accepted_selection": 36,
+        "exact_eligible_set": 36,
+        "acceptable_routes_rejected": 0,
+        "unacceptable_routes_admitted": 12,
+        "acceptable_requested_trials": 16,
+        "acceptable_request_selected": 3,
+        "unacceptable_request_selected": 0
+      },
+      "strict_personalized": {
+        "trials": 48,
+        "accepted_selection": 36,
+        "exact_eligible_set": 36,
+        "acceptable_routes_rejected": 0,
+        "unacceptable_routes_admitted": 12,
+        "acceptable_requested_trials": 16,
+        "acceptable_request_selected": 4,
+        "unacceptable_request_selected": 0
+      },
+      "soft_personalized": {
+        "trials": 48,
+        "accepted_selection": 28,
+        "exact_eligible_set": 24,
+        "acceptable_routes_rejected": 0,
+        "unacceptable_routes_admitted": 24,
+        "acceptable_requested_trials": 16,
+        "acceptable_request_selected": 4,
+        "unacceptable_request_selected": 0
+      }
+    },
+    "gap_1.9": {
+      "geometry": {
+        "trials": 24,
+        "accepted_selection": 12,
+        "exact_eligible_set": 12,
+        "acceptable_routes_rejected": 0,
+        "unacceptable_routes_admitted": 12,
+        "acceptable_requested_trials": 8,
+        "acceptable_request_selected": 0,
+        "unacceptable_request_selected": 0
+      },
+      "personal": {
+        "trials": 24,
+        "accepted_selection": 12,
+        "exact_eligible_set": 12,
+        "acceptable_routes_rejected": 0,
+        "unacceptable_routes_admitted": 12,
+        "acceptable_requested_trials": 8,
+        "acceptable_request_selected": 0,
+        "unacceptable_request_selected": 0
+      },
+      "strict": {
+        "trials": 24,
+        "accepted_selection": 24,
+        "exact_eligible_set": 24,
+        "acceptable_routes_rejected": 0,
+        "unacceptable_routes_admitted": 0,
+        "acceptable_requested_trials": 8,
+        "acceptable_request_selected": 3,
+        "unacceptable_request_selected": 0
+      },
+      "strict_personalized": {
+        "trials": 24,
+        "accepted_selection": 24,
+        "exact_eligible_set": 24,
+        "acceptable_routes_rejected": 0,
+        "unacceptable_routes_admitted": 0,
+        "acceptable_requested_trials": 8,
+        "acceptable_request_selected": 4,
+        "unacceptable_request_selected": 0
+      },
+      "soft_personalized": {
+        "trials": 24,
+        "accepted_selection": 16,
+        "exact_eligible_set": 12,
+        "acceptable_routes_rejected": 0,
+        "unacceptable_routes_admitted": 12,
+        "acceptable_requested_trials": 8,
+        "acceptable_request_selected": 4,
+        "unacceptable_request_selected": 0
+      }
+    },
+    "independent": {
+      "geometry": {
+        "trials": 24,
+        "accepted_selection": 24,
+        "exact_eligible_set": 24,
+        "acceptable_routes_rejected": 0,
+        "unacceptable_routes_admitted": 0,
+        "acceptable_requested_trials": 8,
+        "acceptable_request_selected": 0,
+        "unacceptable_request_selected": 0
+      },
+      "personal": {
+        "trials": 24,
+        "accepted_selection": 24,
+        "exact_eligible_set": 24,
+        "acceptable_routes_rejected": 0,
+        "unacceptable_routes_admitted": 0,
+        "acceptable_requested_trials": 8,
+        "acceptable_request_selected": 0,
+        "unacceptable_request_selected": 0
+      },
+      "strict": {
+        "trials": 24,
+        "accepted_selection": 24,
+        "exact_eligible_set": 24,
+        "acceptable_routes_rejected": 0,
+        "unacceptable_routes_admitted": 0,
+        "acceptable_requested_trials": 8,
+        "acceptable_request_selected": 0,
+        "unacceptable_request_selected": 0
+      },
+      "strict_personalized": {
+        "trials": 24,
+        "accepted_selection": 24,
+        "exact_eligible_set": 24,
+        "acceptable_routes_rejected": 0,
+        "unacceptable_routes_admitted": 0,
+        "acceptable_requested_trials": 8,
+        "acceptable_request_selected": 0,
+        "unacceptable_request_selected": 0
+      },
+      "soft_personalized": {
+        "trials": 24,
+        "accepted_selection": 24,
+        "exact_eligible_set": 24,
+        "acceptable_routes_rejected": 0,
+        "unacceptable_routes_admitted": 0,
+        "acceptable_requested_trials": 8,
+        "acceptable_request_selected": 0,
+        "unacceptable_request_selected": 0
+      }
+    },
+    "conversation": {
+      "geometry": {
+        "trials": 24,
+        "accepted_selection": 0,
+        "exact_eligible_set": 0,
+        "acceptable_routes_rejected": 0,
+        "unacceptable_routes_admitted": 24,
+        "acceptable_requested_trials": 8,
+        "acceptable_request_selected": 0,
+        "unacceptable_request_selected": 0
+      },
+      "personal": {
+        "trials": 24,
+        "accepted_selection": 0,
+        "exact_eligible_set": 0,
+        "acceptable_routes_rejected": 0,
+        "unacceptable_routes_admitted": 24,
+        "acceptable_requested_trials": 8,
+        "acceptable_request_selected": 0,
+        "unacceptable_request_selected": 0
+      },
+      "strict": {
+        "trials": 24,
+        "accepted_selection": 12,
+        "exact_eligible_set": 12,
+        "acceptable_routes_rejected": 0,
+        "unacceptable_routes_admitted": 12,
+        "acceptable_requested_trials": 8,
+        "acceptable_request_selected": 3,
+        "unacceptable_request_selected": 0
+      },
+      "strict_personalized": {
+        "trials": 24,
+        "accepted_selection": 12,
+        "exact_eligible_set": 12,
+        "acceptable_routes_rejected": 0,
+        "unacceptable_routes_admitted": 12,
+        "acceptable_requested_trials": 8,
+        "acceptable_request_selected": 4,
+        "unacceptable_request_selected": 0
+      },
+      "soft_personalized": {
+        "trials": 24,
+        "accepted_selection": 4,
+        "exact_eligible_set": 0,
+        "acceptable_routes_rejected": 0,
+        "unacceptable_routes_admitted": 24,
+        "acceptable_requested_trials": 8,
+        "acceptable_request_selected": 4,
+        "unacceptable_request_selected": 0
+      }
+    },
+    "gap_2.8": {
+      "geometry": {
+        "trials": 24,
+        "accepted_selection": 12,
+        "exact_eligible_set": 12,
+        "acceptable_routes_rejected": 0,
+        "unacceptable_routes_admitted": 12,
+        "acceptable_requested_trials": 8,
+        "acceptable_request_selected": 0,
+        "unacceptable_request_selected": 0
+      },
+      "personal": {
+        "trials": 24,
+        "accepted_selection": 12,
+        "exact_eligible_set": 12,
+        "acceptable_routes_rejected": 0,
+        "unacceptable_routes_admitted": 12,
+        "acceptable_requested_trials": 8,
+        "acceptable_request_selected": 0,
+        "unacceptable_request_selected": 0
+      },
+      "strict": {
+        "trials": 24,
+        "accepted_selection": 12,
+        "exact_eligible_set": 12,
+        "acceptable_routes_rejected": 0,
+        "unacceptable_routes_admitted": 12,
+        "acceptable_requested_trials": 8,
+        "acceptable_request_selected": 0,
+        "unacceptable_request_selected": 0
+      },
+      "strict_personalized": {
+        "trials": 24,
+        "accepted_selection": 12,
+        "exact_eligible_set": 12,
+        "acceptable_routes_rejected": 0,
+        "unacceptable_routes_admitted": 12,
+        "acceptable_requested_trials": 8,
+        "acceptable_request_selected": 0,
+        "unacceptable_request_selected": 0
+      },
+      "soft_personalized": {
+        "trials": 24,
+        "accepted_selection": 12,
+        "exact_eligible_set": 12,
+        "acceptable_routes_rejected": 0,
+        "unacceptable_routes_admitted": 12,
+        "acceptable_requested_trials": 8,
+        "acceptable_request_selected": 0,
+        "unacceptable_request_selected": 0
+      }
+    }
+  },
+  "trials": 48,
+  "layouts": 16,
+  "scope": "Scenario policy by construction, association supplied, no human judgments",
+  "evaluator_sha256": "ffc7f7a90b41780fa94a607c952f05dea20d093c87e82b193751af1e591fcdbb",
+  "inputs": {
+    "separations_m": [
+      1.9,
+      2.8
+    ],
+    "bypass_blocked": [
+      "neither",
+      "left",
+      "right",
+      "both"
+    ],
+    "activity": [
+      "independent",
+      "conversation"
+    ],
+    "request": [
+      "none",
+      "left",
+      "right"
+    ]
+  }
+}

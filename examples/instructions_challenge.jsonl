@@ -1,0 +1,8 @@
+{"id":"spoken_right","instruction":"I'd rather go around on the right side.","expected":{"preferred_route":"bypass_right"}}
+{"id":"spoken_left","instruction":"Could you pass to the left, please?","expected":{"preferred_route":"bypass_left"}}
+{"id":"space_idiom","instruction":"Give pedestrians a little breathing room.","expected":{"personal_space_buffer_bands":1}}
+{"id":"wait_polite","instruction":"Please hold here for a moment.","expected":{"preferred_route":"wait"}}
+{"id":"with_exception","instruction":"Stay left, except in a crowded room.","expected":null}
+{"id":"opposite_sides","instruction":"Prefer right as well as left.","expected":null}
+{"id":"outside_scope","instruction":"Speed up once we clear the group.","expected":null}
+{"id":"partly_supported","instruction":"I prefer right and play a chime.","expected":null}

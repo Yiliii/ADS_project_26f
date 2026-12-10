@@ -1,0 +1,284 @@
+{
+  "by_stratum": {
+    "all": {
+      "geometry": {
+        "scenes": 678,
+        "waits": 209,
+        "moving": 469,
+        "common_core_flags": 190,
+        "changed_vs_occupancy": 0
+      },
+      "personal": {
+        "scenes": 678,
+        "waits": 209,
+        "moving": 469,
+        "common_core_flags": 190,
+        "changed_vs_occupancy": 0
+      },
+      "strict": {
+        "scenes": 678,
+        "waits": 384,
+        "moving": 294,
+        "common_core_flags": 0,
+        "changed_vs_occupancy": 190
+      },
+      "strict_personalized": {
+        "scenes": 678,
+        "waits": 384,
+        "moving": 294,
+        "common_core_flags": 0,
+        "changed_vs_occupancy": 190
+      },
+      "soft_personalized": {
+        "scenes": 678,
+        "waits": 209,
+        "moving": 469,
+        "common_core_flags": 190,
+        "changed_vs_occupancy": 0
+      }
+    },
+    "vlm_annotation_assisted": {
+      "geometry": {
+        "scenes": 584,
+        "waits": 192,
+        "moving": 392,
+        "common_core_flags": 189,
+        "changed_vs_occupancy": 0
+      },
+      "personal": {
+        "scenes": 584,
+        "waits": 192,
+        "moving": 392,
+        "common_core_flags": 189,
+        "changed_vs_occupancy": 0
+      },
+      "strict": {
+        "scenes": 584,
+        "waits": 366,
+        "moving": 218,
+        "common_core_flags": 0,
+        "changed_vs_occupancy": 189
+      },
+      "strict_personalized": {
+        "scenes": 584,
+        "waits": 366,
+        "moving": 218,
+        "common_core_flags": 0,
+        "changed_vs_occupancy": 189
+      },
+      "soft_personalized": {
+        "scenes": 584,
+        "waits": 192,
+        "moving": 392,
+        "common_core_flags": 189,
+        "changed_vs_occupancy": 0
+      }
+    },
+    "bearing_conflict": {
+      "geometry": {
+        "scenes": 122,
+        "waits": 36,
+        "moving": 86,
+        "common_core_flags": 48,
+        "changed_vs_occupancy": 0
+      },
+      "personal": {
+        "scenes": 122,
+        "waits": 36,
+        "moving": 86,
+        "common_core_flags": 48,
+        "changed_vs_occupancy": 0
+      },
+      "strict": {
+        "scenes": 122,
+        "waits": 78,
+        "moving": 44,
+        "common_core_flags": 0,
+        "changed_vs_occupancy": 48
+      },
+      "strict_personalized": {
+        "scenes": 122,
+        "waits": 78,
+        "moving": 44,
+        "common_core_flags": 0,
+        "changed_vs_occupancy": 48
+      },
+      "soft_personalized": {
+        "scenes": 122,
+        "waits": 36,
+        "moving": 86,
+        "common_core_flags": 48,
+        "changed_vs_occupancy": 0
+      }
+    },
+    "no_bearing_conflict": {
+      "geometry": {
+        "scenes": 556,
+        "waits": 173,
+        "moving": 383,
+        "common_core_flags": 142,
+        "changed_vs_occupancy": 0
+      },
+      "personal": {
+        "scenes": 556,
+        "waits": 173,
+        "moving": 383,
+        "common_core_flags": 142,
+        "changed_vs_occupancy": 0
+      },
+      "strict": {
+        "scenes": 556,
+        "waits": 306,
+        "moving": 250,
+        "common_core_flags": 0,
+        "changed_vs_occupancy": 142
+      },
+      "strict_personalized": {
+        "scenes": 556,
+        "waits": 306,
+        "moving": 250,
+        "common_core_flags": 0,
+        "changed_vs_occupancy": 142
+      },
+      "soft_personalized": {
+        "scenes": 556,
+        "waits": 173,
+        "moving": 383,
+        "common_core_flags": 142,
+        "changed_vs_occupancy": 0
+      }
+    },
+    "vlm_annotation_assisted_schema_repair": {
+      "geometry": {
+        "scenes": 94,
+        "waits": 17,
+        "moving": 77,
+        "common_core_flags": 1,
+        "changed_vs_occupancy": 0
+      },
+      "personal": {
+        "scenes": 94,
+        "waits": 17,
+        "moving": 77,
+        "common_core_flags": 1,
+        "changed_vs_occupancy": 0
+      },
+      "strict": {
+        "scenes": 94,
+        "waits": 18,
+        "moving": 76,
+        "common_core_flags": 0,
+        "changed_vs_occupancy": 1
+      },
+      "strict_personalized": {
+        "scenes": 94,
+        "waits": 18,
+        "moving": 76,
+        "common_core_flags": 0,
+        "changed_vs_occupancy": 1
+      },
+      "soft_personalized": {
+        "scenes": 94,
+        "waits": 17,
+        "moving": 77,
+        "common_core_flags": 1,
+        "changed_vs_occupancy": 0
+      }
+    }
+  },
+  "action_class_counts": {
+    "straight": 475,
+    "wait": 152,
+    "bypass": 51
+  },
+  "action_confusion": {
+    "geometry": {
+      "straight": {
+        "straight": 197,
+        "bypass": 152,
+        "wait": 126
+      },
+      "wait": {
+        "wait": 63,
+        "straight": 47,
+        "bypass": 42
+      },
+      "bypass": {
+        "wait": 20,
+        "bypass": 17,
+        "straight": 14
+      }
+    },
+    "personal": {
+      "straight": {
+        "straight": 197,
+        "bypass": 152,
+        "wait": 126
+      },
+      "wait": {
+        "wait": 63,
+        "straight": 47,
+        "bypass": 42
+      },
+      "bypass": {
+        "wait": 20,
+        "bypass": 17,
+        "straight": 14
+      }
+    },
+    "strict": {
+      "straight": {
+        "straight": 133,
+        "wait": 257,
+        "bypass": 85
+      },
+      "wait": {
+        "wait": 92,
+        "straight": 25,
+        "bypass": 35
+      },
+      "bypass": {
+        "wait": 35,
+        "bypass": 11,
+        "straight": 5
+      }
+    },
+    "strict_personalized": {
+      "straight": {
+        "straight": 133,
+        "wait": 257,
+        "bypass": 85
+      },
+      "wait": {
+        "wait": 92,
+        "straight": 25,
+        "bypass": 35
+      },
+      "bypass": {
+        "wait": 35,
+        "bypass": 11,
+        "straight": 5
+      }
+    },
+    "soft_personalized": {
+      "straight": {
+        "straight": 197,
+        "bypass": 152,
+        "wait": 126
+      },
+      "wait": {
+        "wait": 63,
+        "straight": 47,
+        "bypass": 42
+      },
+      "bypass": {
+        "wait": 20,
+        "bypass": 17,
+        "straight": 14
+      }
+    }
+  },
+  "decisions_sha256": "ce55d56fb3d6699172e28e93f6c3cc781683df1fdb26b1e96f45b628edb57927",
+  "references_sha256": "4af4f0f404b0a5662f34d76357b191ac06c80e7f3c49dcf5b861d43cfa7db023",
+  "scope": "Shared predicted core and action labels are descriptive proxies"
+}

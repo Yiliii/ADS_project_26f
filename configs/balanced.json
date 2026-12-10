@@ -1,0 +1,10 @@
+{
+  "profile_name": "balanced",
+  "personal_space_buffer_bands": 0,
+  "interaction_space_buffer_bands": 1,
+  "social_intrusion_weight": 1.0,
+  "vlm_route_preference_weight": 0.25,
+  "user_feedback_weight": 2.0,
+  "wait_cost": 10.0,
+  "preferred_routes": {}
+}

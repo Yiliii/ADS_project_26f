@@ -1,0 +1,22 @@
+{
+  "schema": "ads-references/1",
+  "rows": 678,
+  "parquet_sha256": "61dd8464be3677c85187fadec82443313f85147d29427b13f8911d5903d45c48",
+  "scenes_sha256": "30c4302a8a19f4d95788a72cbb73ac54dd432c19ff4359aadd85b535a6fb59e2",
+  "type_map": {},
+  "reference_fields_available": {
+    "interaction_exists": 667,
+    "action_class": 678
+  },
+  "unmapped_interaction_types": {
+    "With Traffic": 171,
+    "Navigating Trough Large Crowds": 422,
+    "Street Crossing": 33,
+    "Crossing Stationary Queue": 11,
+    "Vehicle Interaction": 4,
+    "Against Traffic": 18,
+    "Stairs": 1,
+    "Narrow Doorway": 16,
+    "Overtaking": 2
+  }
+}

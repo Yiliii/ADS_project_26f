@@ -1,0 +1,768 @@
+{
+  "policy": "abstain-not-associate/1",
+  "counts": {
+    "original_cached": 584,
+    "recovered_with_abstention_policy": 94
+  },
+  "records": [
+    {
+      "sample_id": "ade14ddc129a5e69a2d85962b895126094a243b4ac1b798f5ebe45da048ff7a9",
+      "policy": "abstain-not-associate/1",
+      "notes": [
+        "Abstained on invalid or insufficient participant association"
+      ],
+      "raw_response_sha256": "91aec47cead07d200487d26a6a809400e56e37c01e5af9ecbdce6eb9ae602470"
+    },
+    {
+      "sample_id": "523101bced6f1c2080b6c2393f71ea4c5f75b376055d80df5f138024ecbf407c",
+      "policy": "abstain-not-associate/1",
+      "notes": [
+        "Abstained on invalid or insufficient participant association"
+      ],
+      "raw_response_sha256": "04b89585ee26ad884df92345f8914bf4a9c78c1f726fe36c57211ca9153a0336"
+    },
+    {
+      "sample_id": "6fb8c763dedd047882b92b84e4c4d115d4061fef095f3d86a2ae5fd960585b3a",
+      "policy": "abstain-not-associate/1",
+      "notes": [
+        "Abstained on invalid or insufficient participant association"
+      ],
+      "raw_response_sha256": "f3cdc42c8d958277c08fa9ebd0d527f910bc74fbc90cefbd9c6bf7b658eeb27d"
+    },
+    {
+      "sample_id": "fcf1839ea9d1e406c42e41dae92c4e8cb4e0a2020d5a2d0d9d3a5b392f3ad163",
+      "policy": "abstain-not-associate/1",
+      "notes": [
+        "Abstained on invalid or insufficient participant association"
+      ],
+      "raw_response_sha256": "69ae24139ebd3d05bc339537da3f178e9e757064dd62ee54f76928c279be03a7"
+    },
+    {
+      "sample_id": "6fda99cb50aead6be6a3c67248297cb4592327974f147030bd5d8d8a51b56a7a",
+      "policy": "abstain-not-associate/1",
+      "notes": [
+        "Discarded unsupported group type; no substitute relationship inferred",
+        "Discarded unsupported group type; no substitute relationship inferred"
+      ],
+      "raw_response_sha256": "d0faaf26b266ffedd5b4b6a89c89afd6fe3b53052517836db49374fd48970ab5"
+    },
+    {
+      "sample_id": "1f047d350b05e4d8e693a0dc6bb13a82ee6f59a234912014cda2400c3d2fcebd",
+      "policy": "abstain-not-associate/1",
+      "notes": [
+        "Abstained on invalid or insufficient participant association"
+      ],
+      "raw_response_sha256": "3c0c793e8c51c3e49d7751a302d059ca41c21f48d1378ce5d8c8be51156e0a7f"
+    },
+    {
+      "sample_id": "3c5834a766b31e04f2245ef29e3084d915281bd2e3e90349169ad97d81f41b14",
+      "policy": "abstain-not-associate/1",
+      "notes": [
+        "Abstained on invalid or insufficient participant association"
+      ],
+      "raw_response_sha256": "0ea55b0e90fc1bc50183c2f55478e6cb429c307d787b8c8ae4a7ecd8c3da8785"
+    },
+    {
+      "sample_id": "8fac8c454be40b6e2699f42b803e87bf623d5cda41f4d5d50c33e88d7114d84a",
+      "policy": "abstain-not-associate/1",
+      "notes": [
+        "Discarded unsupported group type; no substitute relationship inferred"
+      ],
+      "raw_response_sha256": "d9a097c1ea6b2c4f9fc777c2094d1eb35fc30b3895616c556a909019a06f3f67"
+    },
+    {
+      "sample_id": "42acb603ca7d575825858163068bd970a40d3a20f4bc76b50de97f2043220d91",
+      "policy": "abstain-not-associate/1",
+      "notes": [
+        "Discarded unsupported group type; no substitute relationship inferred"
+      ],
+      "raw_response_sha256": "8ede31c50c4076a2afbe9a1c3728d5e27b9371d23198ef4fe1d40e55792a0bb3"
+    },
+    {
+      "sample_id": "bbf8573732f40c8318be1af3d91ced07ac65d24596ea2b143c0f56ccd0ef0297",
+      "policy": "abstain-not-associate/1",
+      "notes": [
+        "Abstained on invalid or insufficient participant association"
+      ],
+      "raw_response_sha256": "56785411b003615f53e4c67a716c797513241b7d7277eb68dbb28d50987e9caf"
+    },
+    {
+      "sample_id": "9e7343e9427e119d9ab4c902023a2460ca3b13433987f1d3dd4beb3760ccf20c",
+      "policy": "abstain-not-associate/1",
+      "notes": [
+        "Abstained on invalid or insufficient participant association"
+      ],
+      "raw_response_sha256": "8acfe94f62f009b2235ded7a2e901d1df75209e838f96846630e49a0ed611c60"
+    },
+    {
+      "sample_id": "1ff3fecbff6947232165fe38e44cc12ecb5dd7e989797324509c0ca4232138d6",
+      "policy": "abstain-not-associate/1",
+      "notes": [
+        "Abstained on invalid or insufficient participant association"
+      ],
+      "raw_response_sha256": "7cd74e81cf50c2da74e5240222bd7b8493d2aed7d463498cbfcf9f5c7c2b0df4"
+    },
+    {
+      "sample_id": "22c715f05f4ef9046755cc325c24d6ab281f602ff3222cb35297d2099a260fc7",
+      "policy": "abstain-not-associate/1",
+      "notes": [
+        "Abstained on invalid or insufficient participant association"
+      ],
+      "raw_response_sha256": "2ac6d32e1c24d37a312ac8bf08b5d7695f34f9479b3af39940c0488d914d06a2"
+    },
+    {
+      "sample_id": "8f24e063d7127d3ef0a26e3e7b838e99cb07d0a303538f3ca3ee71c190495230",
+      "policy": "abstain-not-associate/1",
+      "notes": [
+        "Abstained on invalid or insufficient participant association"
+      ],
+      "raw_response_sha256": "5a48cd4b4fb4c2d9bb6ec5c5aa6a90f68a51c30c61be1fad8e6298af8a5dd5aa"
+    },
+    {
+      "sample_id": "d5b8617422f62ae2629aa8223c06567e3be6aa55296295bd635835a5151ca7e1",
+      "policy": "abstain-not-associate/1",
+      "notes": [
+        "Discarded unsupported group type; no substitute relationship inferred",
+        "Discarded unsupported group type; no substitute relationship inferred",
+        "Discarded unsupported group type; no substitute relationship inferred"
+      ],
+      "raw_response_sha256": "35fdb47d4954fcc03f034f9ea490d7b223cc95404575f09d8e8877da5383afe9"
+    },
+    {
+      "sample_id": "292d86f7def3fc7cbf5956f77bf58c4499a99e730e2b88c225f2b8ab08576043",
+      "policy": "abstain-not-associate/1",
+      "notes": [
+        "Abstained on invalid or insufficient participant association"
+      ],
+      "raw_response_sha256": "f142a035461d10516af55952187dcef7657773e8539bb6dd219307e6da7d3f95"
+    },
+    {
+      "sample_id": "5aa89f90decde51bcfa26656fed7fa714c2dd6196a432bea4e6659c272db0fe3",
+      "policy": "abstain-not-associate/1",
+      "notes": [
+        "Abstained on invalid or insufficient participant association"
+      ],
+      "raw_response_sha256": "1666fc61171094469d045ec71073e014bcdeefc02074bcc7650cab9087024210"
+    },
+    {
+      "sample_id": "9bc4d8a67c0f8f0c93abe645b1e8469284162417cd482913af4c267b472da063",
+      "policy": "abstain-not-associate/1",
+      "notes": [
+        "Abstained on invalid or insufficient participant association"
+      ],
+      "raw_response_sha256": "77dd3b1ed7d6e965c74de9c2e2372b707437aee27134f7c5d0459af4455a4062"
+    },
+    {
+      "sample_id": "6fcd71819d03e7698f32de68db8b74828046aac69985f6f29c6159b15f01bbc7",
+      "policy": "abstain-not-associate/1",
+      "notes": [
+        "Abstained on invalid or insufficient participant association"
+      ],
+      "raw_response_sha256": "a3544665f3ecfd263a8f72250bbf35c5a11254a6759394e9430ed48e6a6cb4eb"
+    },
+    {
+      "sample_id": "650aee93afb43f87b2997a6142263bc5fc563ebc7dbfc4140746dab1d379bba7",
+      "policy": "abstain-not-associate/1",
+      "notes": [
+        "Abstained on invalid or insufficient participant association"
+      ],
+      "raw_response_sha256": "dd6a4a124e62a15a3fce58a3144472246cad4d11271f70c235eb9253e45f2515"
+    },
+    {
+      "sample_id": "a7f9a99c86a3b60b586b646a2efcf6d80689371c9241ffd931408f8947937069",
+      "policy": "abstain-not-associate/1",
+      "notes": [
+        "Abstained on invalid or insufficient participant association"
+      ],
+      "raw_response_sha256": "ed3aae7f686b64ce262610b6fc43dfe83980cce880be8542c3b1de61ab781322"
+    },
+    {
+      "sample_id": "fdcd202610708fe9849e52a0742c7a580101a80ea698543930431e8759c4c002",
+      "policy": "abstain-not-associate/1",
+      "notes": [
+        "Abstained on invalid or insufficient participant association"
+      ],
+      "raw_response_sha256": "7cdd4c8505c778d416932ef32d2b115313581f06881c7dadda2c8761cb6f1b45"
+    },
+    {
+      "sample_id": "e05fa3eebc925c9b0f2f65694c5c718d59db961687123a2a586e41ab7957f09d",
+      "policy": "abstain-not-associate/1",
+      "notes": [
+        "Abstained on invalid or insufficient participant association"
+      ],
+      "raw_response_sha256": "f2b962ad552d4556846b014fe823c578d2dece5ecc874a08ebd6f99d9caa3540"
+    },
+    {
+      "sample_id": "b51d3e03bc69a8588ca9db5e9c53be9367e72bcd356f8738d4efb82edee054a3",
+      "policy": "abstain-not-associate/1",
+      "notes": [
+        "Abstained on invalid or insufficient participant association"
+      ],
+      "raw_response_sha256": "455e318f2ee07b2e62c558a2f34653d6ee7c5a2d9e038e71081596a2318582bd"
+    },
+    {
+      "sample_id": "cd56aee28889207df770d816878ffba29371f52567281e02bb89432c93a72de3",
+      "policy": "abstain-not-associate/1",
+      "notes": [
+        "Abstained on invalid or insufficient participant association"
+      ],
+      "raw_response_sha256": "f8f3ea7c9fdcb224ac63042097b199645948995c89d930d1fd79f3a1e346e93a"
+    },
+    {
+      "sample_id": "817dd93e190fa61651dee49c8ca6611f347186bdcd8315d3db16f4079e6de139",
+      "policy": "abstain-not-associate/1",
+      "notes": [
+        "Abstained on invalid or insufficient participant association"
+      ],
+      "raw_response_sha256": "7fe682f63178e537d5ca802667cd519aaaa739290c37f824f785d35a17617ecc"
+    },
+    {
+      "sample_id": "e4c2352921876dcb8973c723ef4d0eec848a3065fb57dcac8ceb12a9c0cbd0d5",
+      "policy": "abstain-not-associate/1",
+      "notes": [
+        "Abstained on invalid or insufficient participant association"
+      ],
+      "raw_response_sha256": "1e5251dbf7479a142660993f204f31cafb5770e269ba969149c5c56a707c937e"
+    },
+    {
+      "sample_id": "6cdb7de76eb5fffc0c87147fe67d8da27ba709e92e8a3c4ec4e51a488e45c4f0",
+      "policy": "abstain-not-associate/1",
+      "notes": [
+        "Abstained on invalid or insufficient participant association"
+      ],
+      "raw_response_sha256": "197af2f9d284f927434cbf04fe7c6532e17c1d4e1c25155b6998753694b860df"
+    },
+    {
+      "sample_id": "7a913359659da391aff6eeea4e8e6841e8b8c58b4b49d77170796aff157b8077",
+      "policy": "abstain-not-associate/1",
+      "notes": [
+        "Abstained on invalid or insufficient participant association"
+      ],
+      "raw_response_sha256": "2c992222109177b0e639ffb897de1185d16b46eef768c2fc0da87f53d3921f25"
+    },
+    {
+      "sample_id": "0c7ed1b8d897804e3feeb467574d58d7782d307351b9db06b8b0acccfb4d40e0",
+      "policy": "abstain-not-associate/1",
+      "notes": [
+        "Abstained on invalid or insufficient participant association"
+      ],
+      "raw_response_sha256": "d6f50cc95e052912f2229d21d83124fd20bc1d6a95e642a5ccb7526ce88e0773"
+    },
+    {
+      "sample_id": "b4381e8c5dc1e8eb408ec302fa2a8aaf8e36f89f8907998e1632da19fa639a82",
+      "policy": "abstain-not-associate/1",
+      "notes": [
+        "Abstained on invalid or insufficient participant association"
+      ],
+      "raw_response_sha256": "d9b6f882cc40f9fa64649e58e1ab6b4560db64f70378cd1f8cf0b7da0cdeb443"
+    },
+    {
+      "sample_id": "6c61560df7457828898cc204ece2e8d1b9b0d7d73286c4994aaa8bf1105bb624",
+      "policy": "abstain-not-associate/1",
+      "notes": [
+        "Abstained on invalid or insufficient participant association"
+      ],
+      "raw_response_sha256": "c6aec1a7254feebd8a0c74c7ae3995966cd859de965cd4a5050a8c5211610023"
+    },
+    {
+      "sample_id": "af50edb8a73551a60f163cd3b978988f1104695a93723af24b40eba4a698630a",
+      "policy": "abstain-not-associate/1",
+      "notes": [
+        "Abstained on invalid or insufficient participant association"
+      ],
+      "raw_response_sha256": "97af8365d534bc0bc9487832a8e753c4ae672151eb3b75bbab06dc7547eb0f60"
+    },
+    {
+      "sample_id": "67624cde2d494cefea18fa541a538e61ed7f72ec5c6159b76cf97476464001c1",
+      "policy": "abstain-not-associate/1",
+      "notes": [
+        "Abstained on invalid or insufficient participant association"
+      ],
+      "raw_response_sha256": "7a9b13ceb4b2cf5fa6b9349ffe30deff1c4a85b943f75c87f3ec47d8a1dafad6"
+    },
+    {
+      "sample_id": "0970efb58668a13505c9f18ff9a456242f9c549634711b9ca0bb6f17cc00551f",
+      "policy": "abstain-not-associate/1",
+      "notes": [
+        "Discarded unsupported group type; no substitute relationship inferred"
+      ],
+      "raw_response_sha256": "3f633222fff4bf96124993b1600eca1509fa425a49b030cc8ec82973d9c7c2ed"
+    },
+    {
+      "sample_id": "ff2d982c29219948702b1662b27e97b6da75d7ee28919750bd7ec007f43b3b9e",
+      "policy": "abstain-not-associate/1",
+      "notes": [
+        "Abstained on invalid or insufficient participant association"
+      ],
+      "raw_response_sha256": "72a3051b19503cb9d4747198cbc5116eb49b6636b1f9dcdbf81c6af24418d57e"
+    },
+    {
+      "sample_id": "25d380a7d94617c03eadbbc520ad720eb0fd0425b51bd0e7e02da1cb67a929b2",
+      "policy": "abstain-not-associate/1",
+      "notes": [
+        "Abstained on invalid or insufficient participant association"
+      ],
+      "raw_response_sha256": "e169d098874d07ce8cd4f2373950dac0bd873e92ae3e900a3216364f04e53ac2"
+    },
+    {
+      "sample_id": "cc9428506ba6dd09c8bae5197a2a66a6c30b428f20badc917552a3a4e028bcf9",
+      "policy": "abstain-not-associate/1",
+      "notes": [
+        "Abstained on invalid or insufficient participant association"
+      ],
+      "raw_response_sha256": "adc03d5c5f5182ae7e57563dc2ba04b88e10a4bd8579f0c3b84cb4beff2c6e31"
+    },
+    {
+      "sample_id": "a970dd109bdbdebf683a68d6991ed9317fb311531b26ea880b64820fc01b26fd",
+      "policy": "abstain-not-associate/1",
+      "notes": [
+        "Abstained on invalid or insufficient participant association"
+      ],
+      "raw_response_sha256": "f7abbdad48eb4d14e7c7b79c32e545e7e1219e7e899ed1d14b314275a1550138"
+    },
+    {
+      "sample_id": "ff02d127170911c6633d2161edb39cf02910c3ce6e0cb66059d11d4b3a55b320",
+      "policy": "abstain-not-associate/1",
+      "notes": [
+        "Discarded unsupported group type; no substitute relationship inferred"
+      ],
+      "raw_response_sha256": "c49f0bb9edd9387c3f1ef6c8debd013de11c15019f53cc633c393eef86c77064"
+    },
+    {
+      "sample_id": "668de06e110fe388fe0bc136d47fe6eef05015360e6295ff762c579a717e93de",
+      "policy": "abstain-not-associate/1",
+      "notes": [
+        "Abstained on invalid or insufficient participant association"
+      ],
+      "raw_response_sha256": "27d6a8f39be6fce83f0a14f8639b06474f76951099576f0937cfebd3514b8d5f"
+    },
+    {
+      "sample_id": "d1398f85725425c092664c258a1a8572871fef6c7d75c89859fc234bdbeb6c32",
+      "policy": "abstain-not-associate/1",
+      "notes": [
+        "Abstained on invalid or insufficient participant association"
+      ],
+      "raw_response_sha256": "f4e184985b23153948cc84c25330c0e80ff4459d1dc40c3506af5617be866bae"
+    },
+    {
+      "sample_id": "580bfa2b4dbf2eb334e7070028f8b2ef0c9b02b5b1a05e5b14d4f01053644df9",
+      "policy": "abstain-not-associate/1",
+      "notes": [
+        "Abstained on invalid or insufficient participant association"
+      ],
+      "raw_response_sha256": "462e7f6e9ba68ad492ac1b09372c140353b1d73b0d82608861e02412ed698b8e"
+    },
+    {
+      "sample_id": "2bc6567ca16e209c0836685339e0ef17b890cfc3e322e7a776933b20f3e9f630",
+      "policy": "abstain-not-associate/1",
+      "notes": [
+        "Abstained on invalid or insufficient participant association"
+      ],
+      "raw_response_sha256": "d146cc519082999419b85073d0a1ba06ca0c8b1e642a7a735aca3e6a3d85ba6d"
+    },
+    {
+      "sample_id": "89ea192af5d744bda521531cee343ef3f05eac907e68c44e6e4f53678d307f89",
+      "policy": "abstain-not-associate/1",
+      "notes": [
+        "Abstained on invalid or insufficient participant association"
+      ],
+      "raw_response_sha256": "5a5b66b51501f10d972de371fb69caadca11a4bef6abdb398ca8443b258c00df"
+    },
+    {
+      "sample_id": "27fe518942cf57a3abf385e855b28d14cfad8cf32b7ce3d26e163a66503e0d23",
+      "policy": "abstain-not-associate/1",
+      "notes": [
+        "Abstained on invalid or insufficient participant association"
+      ],
+      "raw_response_sha256": "ccf55e837a964ca58245521eae460ab30571ca1ae2bc76ee9e3699f7db4e0a6e"
+    },
+    {
+      "sample_id": "785193b914ccce0690ed584927385b5ba19ece5317e3052945573d9c6f8bcaec",
+      "policy": "abstain-not-associate/1",
+      "notes": [
+        "Abstained on invalid or insufficient participant association"
+      ],
+      "raw_response_sha256": "753a5693f0b0d4291cc6fe53ac0b288ba355c1a41c4d58280e8c9f2938f22ae2"
+    },
+    {
+      "sample_id": "ae6fa8ffb3e7ff28b393c060d6221330fc09eda4d0b08d57c193da55611135d6",
+      "policy": "abstain-not-associate/1",
+      "notes": [
+        "Abstained on invalid or insufficient participant association"
+      ],
+      "raw_response_sha256": "cbbfc989581c94822633dbc6fcccf5cf26573b8ac200fb6c5d29f19d14a59dfe"
+    },
+    {
+      "sample_id": "1a8f2a5900be75227e631a7092fbcc2256f21e976a2451ace1121281db01fb73",
+      "policy": "abstain-not-associate/1",
+      "notes": [
+        "Abstained on invalid or insufficient participant association"
+      ],
+      "raw_response_sha256": "cc384f890f7784ff19fc7e23a1f46ddbd45f9a239a33a4629be16ba11049bc2f"
+    },
+    {
+      "sample_id": "46742ee797d5dcfd63dc962c26db2355a606dc9afcfd322a1bcedd0fb849147a",
+      "policy": "abstain-not-associate/1",
+      "notes": [
+        "Abstained on invalid or insufficient participant association"
+      ],
+      "raw_response_sha256": "309077080eb65ade273e6f3ab4d877d75943f8dddeb78dfacf52366dbcbcd268"
+    },
+    {
+      "sample_id": "e68b041f37ea8fa1965cc839f61924034ec2e85c0c88684fddd65d225ea49797",
+      "policy": "abstain-not-associate/1",
+      "notes": [
+        "Abstained on invalid or insufficient participant association"
+      ],
+      "raw_response_sha256": "86cbb5b57dd127c4c3a6c34dff5df3680775a08ceaeabbf2e34ac9a6547e5eff"
+    },
+    {
+      "sample_id": "b62021ca863216a33a069d6c32ac225775bea8a1f55ef3d9e5b7e7249a26a545",
+      "policy": "abstain-not-associate/1",
+      "notes": [
+        "Abstained on invalid or insufficient participant association"
+      ],
+      "raw_response_sha256": "d146cc519082999419b85073d0a1ba06ca0c8b1e642a7a735aca3e6a3d85ba6d"
+    },
+    {
+      "sample_id": "61ea39f62e833b2c4a7f7dd8e35e6cd0f48e4edd03dcead453e6da9a70942de5",
+      "policy": "abstain-not-associate/1",
+      "notes": [
+        "Discarded unsupported group type; no substitute relationship inferred"
+      ],
+      "raw_response_sha256": "053671a2e8a40462da7e684ecc42bf926d73ad5317b88451198e904661d7a6ec"
+    },
+    {
+      "sample_id": "388e0e0dc946ca873c37e0c880ed59fcece9d7087d26946aa62ee5f4b5492e1e",
+      "policy": "abstain-not-associate/1",
+      "notes": [
+        "Abstained on invalid or insufficient participant association"
+      ],
+      "raw_response_sha256": "146d97bb5ae1070d59d82927729c7fa198add20612b26b2a8f74d4b78c87fc48"
+    },
+    {
+      "sample_id": "b11a2b4bbb4f99a55b67758516becc6951b25844d471c5b11f0af09f42872392",
+      "policy": "abstain-not-associate/1",
+      "notes": [
+        "Abstained on invalid or insufficient participant association"
+      ],
+      "raw_response_sha256": "33aec40c1f5c12cd01d93c9adaba744b2c6d41c6465cfe9a9f2259cf2817e7fd"
+    },
+    {
+      "sample_id": "5373374c00731f7ded702da2fd99d62bfbd2df30f5d610ba33380ebe58e2e1af",
+      "policy": "abstain-not-associate/1",
+      "notes": [
+        "Abstained on invalid or insufficient participant association"
+      ],
+      "raw_response_sha256": "c55c2a816589a012011e1f3195893ca8f92181b4fbdf76827d02a3cd3a155245"
+    },
+    {
+      "sample_id": "136daa2738cb3df970178c546d8433fc855f5eb02bc2f268ca83fbba3905ca10",
+      "policy": "abstain-not-associate/1",
+      "notes": [
+        "Abstained on invalid or insufficient participant association"
+      ],
+      "raw_response_sha256": "84d01123df3f95fc2df749885a80577854e7ea35c73928f005324285c844d662"
+    },
+    {
+      "sample_id": "d95b2622afe7130388177cd682416afb8ac2d00004a1ef296c8a017426265176",
+      "policy": "abstain-not-associate/1",
+      "notes": [
+        "Abstained on invalid or insufficient participant association"
+      ],
+      "raw_response_sha256": "731f8a984c1a31cc4ab4652640d824f8d11dcb5acd9fe739869c2497013e74a1"
+    },
+    {
+      "sample_id": "58d44dd6404dd6b23eac575ffed7cc07c26fe4a2b3d0e3fc2b5863b30d6436e5",
+      "policy": "abstain-not-associate/1",
+      "notes": [
+        "Abstained on invalid or insufficient participant association"
+      ],
+      "raw_response_sha256": "0095cc3ed759ea6f571db786caac0fc749665731019c19da7e4fe3572ccdaab8"
+    },
+    {
+      "sample_id": "db13b085e6ccd21a09600c0587d9acc4aeb6f854838fdd974ffe8d0aee4e0fa0",
+      "policy": "abstain-not-associate/1",
+      "notes": [
+        "Abstained on invalid or insufficient participant association"
+      ],
+      "raw_response_sha256": "e4f0b4aa5bd42200af170033b7e7a8298fcd89e4661bcabbfde7eef45665d50d"
+    },
+    {
+      "sample_id": "6c649f32383ac7c04bd6994898529c1c4beb0ed62bcc541bd943bcf8e8bbf2ae",
+      "policy": "abstain-not-associate/1",
+      "notes": [
+        "Abstained on invalid or insufficient participant association"
+      ],
+      "raw_response_sha256": "e983f82d6661a803ae4d45bc7ead456b91c735f1ce813b709226e61812bfb50f"
+    },
+    {
+      "sample_id": "f263145172f9ce5ab374db93b01b5e2f24be12d6c88b5b85db2275a78192e368",
+      "policy": "abstain-not-associate/1",
+      "notes": [
+        "Abstained on invalid or insufficient participant association"
+      ],
+      "raw_response_sha256": "c55c2a816589a012011e1f3195893ca8f92181b4fbdf76827d02a3cd3a155245"
+    },
+    {
+      "sample_id": "2dee24a907dc31cf82a4fecf8cb24204545bf06c905da10e8eed6c542ad7afd2",
+      "policy": "abstain-not-associate/1",
+      "notes": [
+        "Abstained on invalid or insufficient participant association"
+      ],
+      "raw_response_sha256": "0559da4b3063b361615951d48a16392ba4f3292cb71c82ea350940dc6ea5aeab"
+    },
+    {
+      "sample_id": "720355eb026976354c977543c69766e6710fe569083f7a062996bdf363f192f8",
+      "policy": "abstain-not-associate/1",
+      "notes": [
+        "Abstained on invalid or insufficient participant association"
+      ],
+      "raw_response_sha256": "38e59c2e85cc2e204bfb8a69a80324bc817f3bf280fa70bb0a3beec232151a14"
+    },
+    {
+      "sample_id": "6b2aa0c0a6754685842b97fd94d9ebc00b80cdd3585d2f1d03ec0382eeaeb3d0",
+      "policy": "abstain-not-associate/1",
+      "notes": [
+        "Abstained on invalid or insufficient participant association"
+      ],
+      "raw_response_sha256": "36b72175781e9aa26639f0b81be86b698ef7b0f97e085dc5fc2a42ecede9c87c"
+    },
+    {
+      "sample_id": "e651b4f5cbbba7fc318db62d9ff82235fcda315ae39b6b843fc681e4ead5d9e1",
+      "policy": "abstain-not-associate/1",
+      "notes": [
+        "Abstained on invalid or insufficient participant association"
+      ],
+      "raw_response_sha256": "d409195f715299d4ca636920e0c12ef47af611d8483d2765426247f36ba68de2"
+    },
+    {
+      "sample_id": "638a186e73be0c9eb9c33a93c0f7c79379ce6951f40f849b2ceb7181d006767d",
+      "policy": "abstain-not-associate/1",
+      "notes": [
+        "Abstained on invalid or insufficient participant association"
+      ],
+      "raw_response_sha256": "cf1ca72cdaab901ccbc2a34e8d53e22687350cf2d40ee37de1d78d8f640dc6ad"
+    },
+    {
+      "sample_id": "098315db2775c46d4716ae5be6790cc136fff7532b12e1e6eb81e78cd58f6f46",
+      "policy": "abstain-not-associate/1",
+      "notes": [
+        "Abstained on invalid or insufficient participant association"
+      ],
+      "raw_response_sha256": "7c92e0ee0f38e65a8ca3b01f89998001e83165c5e0f7303b7ea7ebd6b3a26368"
+    },
+    {
+      "sample_id": "a12b08e513e375edcceb544c74803b8054594aa47eb5b568a79476185afcfb16",
+      "policy": "abstain-not-associate/1",
+      "notes": [
+        "Abstained on invalid or insufficient participant association"
+      ],
+      "raw_response_sha256": "b16153eaeb4cd11023f465ce0df0c772023406ba7c045c12540ecc053bf7bd55"
+    },
+    {
+      "sample_id": "b1e906cb872e0f4c4bc7a1945d3ff5fc879a29079fd76eb35fdb1d8db6a66576",
+      "policy": "abstain-not-associate/1",
+      "notes": [
+        "Abstained on invalid or insufficient participant association"
+      ],
+      "raw_response_sha256": "7c2368b37b80e045229413e419fcfb7c5c8cc1d523bde15beb25df36c6625ac6"
+    },
+    {
+      "sample_id": "ed91547a0594d1eeede59da910a6c3ac9a08f39a599971ae9af09318ed52c2f8",
+      "policy": "abstain-not-associate/1",
+      "notes": [
+        "Abstained on invalid or insufficient participant association"
+      ],
+      "raw_response_sha256": "2ac6d32e1c24d37a312ac8bf08b5d7695f34f9479b3af39940c0488d914d06a2"
+    },
+    {
+      "sample_id": "d8640120085b6d68eeb2730f01df632e5e3f58677033399bacbdd05edb4f114a",
+      "policy": "abstain-not-associate/1",
+      "notes": [
+        "Abstained on invalid or insufficient participant association"
+      ],
+      "raw_response_sha256": "e6880703b5ef12e2817404830d48811fb6bb2b75225648d352af1b7d7d600018"
+    },
+    {
+      "sample_id": "74dd71899add5f8cd3f5fff1b56a953b79f0cc641c7797cac1840b415969e31e",
+      "policy": "abstain-not-associate/1",
+      "notes": [
+        "Abstained on invalid or insufficient participant association"
+      ],
+      "raw_response_sha256": "a4e197dd31c1c70dd1fb1145b0202c120eb9f2cfaede2a5c6221b9ba447f2b11"
+    },
+    {
+      "sample_id": "9ac9e05b36b9573585e277d1d65022d2451299b6d0f26e5727d11b3df273f75c",
+      "policy": "abstain-not-associate/1",
+      "notes": [
+        "Abstained on invalid or insufficient participant association"
+      ],
+      "raw_response_sha256": "8d0381f6689c47f9e2ac070c6fe2ad3ba7123f3925443eed23faec2d7f83b476"
+    },
+    {
+      "sample_id": "6d1a9be82b6090927fa012d5cf727ba33272fcb1bd7c88bfc8d27d71f1a8d99d",
+      "policy": "abstain-not-associate/1",
+      "notes": [
+        "Abstained on invalid or insufficient participant association"
+      ],
+      "raw_response_sha256": "1a73beaab7206d7ba81d939e527df2365b3457834a680a6ed475a76c78b4e163"
+    },
+    {
+      "sample_id": "f3954b9230cd48b6f52e982f6b6adfb7bfd39cd89d4a0b2d494c7ce27052f7e7",
+      "policy": "abstain-not-associate/1",
+      "notes": [
+        "Abstained on invalid or insufficient participant association"
+      ],
+      "raw_response_sha256": "518b7f5bef9a48e6fd7c73578e43226e25bb8a958736599f7a8329a351c83ec2"
+    },
+    {
+      "sample_id": "a1c5da87fb508ed8ea05de11785ce660d3fdc917728a7968ac731ca999937ff0",
+      "policy": "abstain-not-associate/1",
+      "notes": [
+        "Abstained on invalid or insufficient participant association"
+      ],
+      "raw_response_sha256": "146d97bb5ae1070d59d82927729c7fa198add20612b26b2a8f74d4b78c87fc48"
+    },
+    {
+      "sample_id": "905393fa9b98b089ac312138ebb889e05289acca144f7028fe10c6e84339972f",
+      "policy": "abstain-not-associate/1",
+      "notes": [
+        "Abstained on invalid or insufficient participant association"
+      ],
+      "raw_response_sha256": "22510efd17f4fe273e8bb7014489edce74e0f423e0d9c1529c9ac3b8fd101f5e"
+    },
+    {
+      "sample_id": "a8956265807dad3169848386f2f9783d6d8d0e0ed86e373bc25ea7fd501a1a64",
+      "policy": "abstain-not-associate/1",
+      "notes": [
+        "Abstained on invalid or insufficient participant association"
+      ],
+      "raw_response_sha256": "0641526c7e8d2384fbaf7ae24acf0115ba29e90372cf6b675aaf52a4d9b1c243"
+    },
+    {
+      "sample_id": "2f059e8b7ec3c8f8060e5f84aa7e72bba7b23cb3104c087f18dbd091616f5513",
+      "policy": "abstain-not-associate/1",
+      "notes": [
+        "Abstained on invalid or insufficient participant association"
+      ],
+      "raw_response_sha256": "bc3c8743ab8ccdf3348cfc69a3be02a3df4b7a4128a8a8e3a23149e9d759a08a"
+    },
+    {
+      "sample_id": "504329dffb6c9fdb68ce43687d418debb45ec814a74c0b6e129b6c497b3a5eaa",
+      "policy": "abstain-not-associate/1",
+      "notes": [
+        "Abstained on invalid or insufficient participant association"
+      ],
+      "raw_response_sha256": "7b5ea58f03db94882d7162dd845504369617b6ffa736512541452b696c1b43af"
+    },
+    {
+      "sample_id": "6d0eceab2c21da138782c1c9b1a0ad72992a621ef43312b60f22588d69cd9922",
+      "policy": "abstain-not-associate/1",
+      "notes": [
+        "Abstained on invalid or insufficient participant association"
+      ],
+      "raw_response_sha256": "2ce58f3f5bfe07a30f0d3c943d2e69b37b098de6d2a2874fc06397806a01b670"
+    },
+    {
+      "sample_id": "4370d1e5f827a5e6a26e5e813a2a046d04bbe9c3186e71630f905abfd401fc11",
+      "policy": "abstain-not-associate/1",
+      "notes": [
+        "Abstained on invalid or insufficient participant association"
+      ],
+      "raw_response_sha256": "03db3687db37669a633b4f642d22e2163c50117be2bb8f04c36a736ce1610f7c"
+    },
+    {
+      "sample_id": "b3a9d075e631b78021d2c51ad27198b0d259300bf28aad3d46e7ebb10274ce9a",
+      "policy": "abstain-not-associate/1",
+      "notes": [
+        "Abstained on invalid or insufficient participant association"
+      ],
+      "raw_response_sha256": "4d26f5e5271a2d7d2c7ac263bd6726f755608afcdad116f9f4ea35a1fe2e82c9"
+    },
+    {
+      "sample_id": "9df110559d792ecf3c830f5778627191ae075f8cf711b9b49c68f9e7e020210e",
+      "policy": "abstain-not-associate/1",
+      "notes": [
+        "Abstained on invalid or insufficient participant association"
+      ],
+      "raw_response_sha256": "4f376383ebc06f143b54e8fa81f03c833c548d0a146cd6c9e3fd0a1452b072d2"
+    },
+    {
+      "sample_id": "9d80c9dcca54569896a441d0b04b8971a048ef01a69f56251a03f5d337a555be",
+      "policy": "abstain-not-associate/1",
+      "notes": [
+        "Abstained on invalid or insufficient participant association"
+      ],
+      "raw_response_sha256": "e54a443dd19ee1cc60bd4befba0cdcadf0be89d6feca910f4e3c38d01f20ec90"
+    },
+    {
+      "sample_id": "e5425733aabef15c136837f20f927bc771dc7d2d0ca2d034dc97b9466a66adbe",
+      "policy": "abstain-not-associate/1",
+      "notes": [
+        "Abstained on invalid or insufficient participant association"
+      ],
+      "raw_response_sha256": "9b0e8cb423b60dc5f219fcfceee0c0ba53da822c26708036ac37f11d62871252"
+    },
+    {
+      "sample_id": "587759647d5a005ea9ab50f157729887b3b7bc73e908ab2485efae1cc4adbdf9",
+      "policy": "abstain-not-associate/1",
+      "notes": [
+        "Abstained on invalid or insufficient participant association"
+      ],
+      "raw_response_sha256": "b17a2b0193227e66a2fa067038d8e647586f866d2b891e4ae7fea9f1e0d39ed1"
+    },
+    {
+      "sample_id": "125297cc0747be3780dced4f85b7ae4fa59b6ea08c7230d4bff0f07b3ef17773",
+      "policy": "abstain-not-associate/1",
+      "notes": [
+        "Abstained on invalid or insufficient participant association"
+      ],
+      "raw_response_sha256": "d5529ab0d37199d253537da3248092675b38bdb7a874b374e094ef3f1ab8b8b8"
+    },
+    {
+      "sample_id": "2af033a38353a6335437392207a2e6797827354dce2c8a3ff6eb1c07e8d1c992",
+      "policy": "abstain-not-associate/1",
+      "notes": [
+        "Abstained on invalid or insufficient participant association"
+      ],
+      "raw_response_sha256": "f13ec081fbc71c0a99b1530d63ed48015e06316478c850343188c539d84c6e73"
+    },
+    {
+      "sample_id": "ddd5b2d647da1afc8f6715d0fbdce429071b16a12ad6f5be459f06c10bec927e",
+      "policy": "abstain-not-associate/1",
+      "notes": [
+        "Abstained on invalid or insufficient participant association"
+      ],
+      "raw_response_sha256": "fa6d78e6c78383e46a4f0774a836bc7d84cc2da366162987179e372bd2495197"
+    },
+    {
+      "sample_id": "69b76be28b0550fb407c82c62f72a9150d0517c96d84a8c9a5796cb916c6c1d1",
+      "policy": "abstain-not-associate/1",
+      "notes": [
+        "Abstained on invalid or insufficient participant association"
+      ],
+      "raw_response_sha256": "dbe7556c392227dd49f557b8f83bd704b47d53199848ba8b9b498f5c86bae375"
+    },
+    {
+      "sample_id": "80bd06a5464c82dd92f2ecb2cbad9b5eb0ea80167104a7ff13a91ee2365ef965",
+      "policy": "abstain-not-associate/1",
+      "notes": [
+        "Abstained on invalid or insufficient participant association"
+      ],
+      "raw_response_sha256": "db4e59046f5d34b84cacc1b77e29fe176e9c380a1a0c9517d998c4456f4160c2"
+    },
+    {
+      "sample_id": "1c1ec641dcb6fc847c501009f915b8cfcffcbdb3789e8151e2034e91c5a31e73",
+      "policy": "abstain-not-associate/1",
+      "notes": [
+        "Abstained on invalid or insufficient participant association"
+      ],
+      "raw_response_sha256": "f6a433e19bcec4ea356e80cc988923d7fa3c4eedabe7b87083125c503e401fcb"
+    }
+  ],
+  "source_sha256": "30c4302a8a19f4d95788a72cbb73ac54dd432c19ff4359aadd85b535a6fb59e2",
+  "cache_sha256": "1a69a2b18f65365e8181ca8d1615dacc0c6ddc6521cdde8ba056efb70446f78b",
+  "manifest_sha256": "c230b64595521cf58742a813143e00846ebd8adea2fddd1feb1a8d685c30e31a",
+  "warning": "Schema recovery with abstention is a separate experimental condition. It does not validate social facts."
+}

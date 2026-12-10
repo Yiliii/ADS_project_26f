@@ -1,0 +1,12 @@
+{
+  "reports": [
+    "metrics.manual.json"
+  ],
+  "policy": "Separate reports. Manual labels do not overwrite dataset values. Missing labels are excluded.",
+  "reference_files": {
+    "manual": {
+      "path": "examples/route_acceptability.jsonl",
+      "sha256": "5746fc05857172d306b94c5dacb73fa46197eb6791b30e1e80c8e51fe23b9595"
+    }
+  }
+}

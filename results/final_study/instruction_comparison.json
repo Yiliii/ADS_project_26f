@@ -1,0 +1,66 @@
+{
+  "interpreters": {
+    "deterministic": {
+      "trials": 85,
+      "unique_source_scenes": 5,
+      "per_instruction_accuracy": {
+        "right": 1,
+        "left_paraphrase": 1,
+        "on_right": 1,
+        "straight": 1,
+        "wait": 1,
+        "more": 1,
+        "farther": 1,
+        "group_space": 1,
+        "less_group": 1,
+        "combined": 1,
+        "conditional": 1,
+        "negated": 1,
+        "conflict": 1,
+        "unsupported": 1,
+        "ambiguous": 1,
+        "contradictory_space": 1,
+        "minimum": 1
+      },
+      "instruction_status_counts": {
+        "interpreted": 50,
+        "rejected": 35
+      },
+      "macro_instruction_accuracy": 1,
+      "mean_interpretation_latency_s": 2.3125396931872648e-05
+    },
+    "vlm": {
+      "trials": 85,
+      "unique_source_scenes": 5,
+      "per_instruction_accuracy": {
+        "right": 0.2,
+        "left_paraphrase": 0.8,
+        "on_right": 1,
+        "straight": 1,
+        "wait": 1,
+        "more": 0,
+        "farther": 0,
+        "group_space": 1,
+        "less_group": 1,
+        "combined": 0,
+        "conditional": 1,
+        "negated": 1,
+        "conflict": 0,
+        "unsupported": 0,
+        "ambiguous": 0.4,
+        "contradictory_space": 0,
+        "minimum": 0
+      },
+      "instruction_status_counts": {
+        "failed": 14,
+        "rejected": 13,
+        "interpreted": 58
+      },
+      "macro_instruction_accuracy": 0.49411764705882355,
+      "mean_interpretation_latency_s": 1.8954739613868927
+    }
+  },
+  "route_agreement": 0.9647058823529412,
+  "profile_agreement": 0.5411764705882353,
+  "scope": "Repeated instructions are paired trials. Independent scene count is reported separately."
+}

@@ -1,0 +1,77 @@
+{
+  "counts": {
+    "route": {
+      "trials": 678,
+      "multiple_choices": 139,
+      "changed_choice": 108,
+      "changes_with_multiple_choices": 108,
+      "right_eligible": 158,
+      "right_selected_when_eligible": 158,
+      "requested_side_eligible": 158,
+      "neutral_requested_side_selected": 50,
+      "requested_side_selected": 158,
+      "added_waits": 0
+    },
+    "route_left": {
+      "trials": 678,
+      "multiple_choices": 139,
+      "changed_choice": 38,
+      "changes_with_multiple_choices": 38,
+      "right_eligible": 158,
+      "right_selected_when_eligible": 50,
+      "requested_side_eligible": 119,
+      "neutral_requested_side_selected": 81,
+      "requested_side_selected": 119,
+      "added_waits": 0
+    },
+    "comfort": {
+      "trials": 678,
+      "multiple_choices": 139,
+      "changed_choice": 78,
+      "changes_with_multiple_choices": 78,
+      "right_eligible": 158,
+      "right_selected_when_eligible": 99,
+      "requested_side_eligible": 0,
+      "neutral_requested_side_selected": 0,
+      "requested_side_selected": 0,
+      "added_waits": 0
+    },
+    "combined": {
+      "trials": 678,
+      "multiple_choices": 139,
+      "changed_choice": 137,
+      "changes_with_multiple_choices": 137,
+      "right_eligible": 158,
+      "right_selected_when_eligible": 158,
+      "requested_side_eligible": 158,
+      "neutral_requested_side_selected": 50,
+      "requested_side_selected": 158,
+      "added_waits": 0
+    }
+  },
+  "transitions": {
+    "route": {
+      "straight to bypass_right": 56,
+      "bypass_left to bypass_right": 52
+    },
+    "comfort": {
+      "straight to bypass_right": 49,
+      "straight to bypass_left": 29
+    },
+    "combined": {
+      "straight to bypass_right": 56,
+      "straight to bypass_left": 29,
+      "bypass_left to bypass_right": 52
+    },
+    "route_left": {
+      "straight to bypass_left": 38
+    }
+  },
+  "requests": {
+    "route": "I prefer right",
+    "route_left": "I prefer left",
+    "comfort": "Give people more space",
+    "combined": "I prefer right and give people more space"
+  },
+  "scope": "Paired planner behavior on shared cached context, without preference ratings."
+}

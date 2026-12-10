@@ -1,0 +1,10 @@
+{
+  "profile_name": "high-comfort",
+  "personal_space_buffer_bands": 2,
+  "interaction_space_buffer_bands": 2,
+  "social_intrusion_weight": 2.0,
+  "vlm_route_preference_weight": 0.1,
+  "user_feedback_weight": 2.0,
+  "wait_cost": 7.0,
+  "preferred_routes": {}
+}

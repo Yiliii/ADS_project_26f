@@ -1,0 +1,52 @@
+{
+  "input_sha256": "0668f892251418b43b9608d8af09c56e63d411c9ac1a5965f3378c94f93e8d46",
+  "model_path": "/home/ybai07/Class/ADS/models/Qwen2-VL-7B-Instruct",
+  "model_id": "Qwen/Qwen2-VL-7B-Instruct",
+  "model_revision": "eed13092ef92e448dd6875b2a00151bd3f7db0ac",
+  "backend": "ads_nav.vision:LocalSocialNavigationVLM",
+  "reuse_context": true,
+  "prompt": "Infer visible social context. The supplied roster contains annotation\nIDs, qualitative positions and person counts only. Associate IDs only when the image\nand roster support the match. Never infer all nearby people are a group. Abstain from\nuncertain associations. Return one JSON object with keys active_group (boolean or null),\ninteraction_type (conversation, photography, group_activity, independent_people, unknown),\npeople_count (nonnegative integer or null), interactions (array of objects with type,\nparticipants as roster IDs, uncertain as boolean), caption (one factual sentence),\nexplanation (one concise public justification). Empty participants means unresolved.\nNo private reasoning. Annotation positions are auxiliary inputs, not visual predictions.\n",
+  "prompt_version": "ads-social-context/2",
+  "generation": {
+    "do_sample": false,
+    "max_new_tokens": 512
+  },
+  "local_model_configs": {
+    "chat_template.json": "ad60d90252ed0b0705ba14e2d0ad0fec0beac1ea955642b54059b36052d8bc96",
+    "tokenizer_config.json": "ff5c4fd898fe8c39591eb70e5d39d2782802d4204d6ae9ba1223252f354842a0",
+    "tokenizer.json": "cb63a0a23eef3d5b01063a9880a1925a65aaf4d1591d519910ee3527852950a0",
+    "generation_config.json": "85fb0349cef993fe7d1cab4baa61c81a42326c3a549dc220fcecb43e6eea3413",
+    "config.json": "4745aaba24756172765cb804b86512792202df6c65ac28989355971bbb27649c",
+    "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+    "preprocessor_config.json": "b5eaad0c2815f07631535dcc58f3c462b0d73693638ad21d19f3c50820eae1cc",
+    "model.safetensors.index.json": "4cb1cbc47a33f4b18226b5d938127227cbdcb21bf0448f78aa665e3dbe7f15d6"
+  },
+  "weight_file_stats": {
+    "model-00001-of-00005.safetensors": {
+      "bytes": 3898649896,
+      "mtime_ns": 1794418473953413611
+    },
+    "model-00004-of-00005.safetensors": {
+      "bytes": 3864733680,
+      "mtime_ns": 1794418490680824708
+    },
+    "model-00002-of-00005.safetensors": {
+      "bytes": 3864726320,
+      "mtime_ns": 1794418479892559573
+    },
+    "model-00005-of-00005.safetensors": {
+      "bytes": 1089994880,
+      "mtime_ns": 1794418493934904681
+    },
+    "model-00003-of-00005.safetensors": {
+      "bytes": 3864726424,
+      "mtime_ns": 1794418485232690813
+    }
+  },
+  "inference_source_sha256": "daaefb21cc34ea3f9db9b1d0fc08e69cab2133fa7cae3a816eb4c6ce94ef287f",
+  "workflow_source_sha256": "d96fb824d9c85621f3ad2174ebf54d0740bade5342f554ed97317905f6ed9808",
+  "backend_source_sha256": "daaefb21cc34ea3f9db9b1d0fc08e69cab2133fa7cae3a816eb4c6ce94ef287f",
+  "association_note": "Qualitative annotation assisted. Participant correctness requires independent labels.",
+  "errors": [],
+  "valid_contexts": 85
+}

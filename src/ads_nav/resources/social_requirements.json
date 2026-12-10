@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "library_id": "ads-social-requirements",
+  "library_version": "2.0.0",
+  "spatial_representation": "SNEI qualitative egocentric bearing sectors and distance bands",
+  "rules": [
+    {
+      "rule_id": "personal-space",
+      "version": "2.0.0",
+      "kind": "personal_space",
+      "trigger": "each_agent_with_relative_position",
+      "participant_selector": "individually grounded annotated agents",
+      "grounding_sources": [
+        "Agents.*.PositionToRobot",
+        "Agents.*.ProximityToRobot"
+      ],
+      "base_angular_buffer_steps": 0,
+      "profile_buffer_field": "personal_space_buffer_bands",
+      "uncertainty": "The annotated relative sector and categorical distance band are retained; no metric coordinates are inferred.",
+      "severity": "hard"
+    },
+    {
+      "rule_id": "interaction-space",
+      "version": "2.0.0",
+      "kind": "interaction_space",
+      "trigger": "active_social_group_and_relative_position",
+      "participant_selector": "explicit association, or one annotated engaged group entity in annotation proxy mode",
+      "grounding_sources": [
+        "Agents.*.PositionToRobot",
+        "Agents.*.ProximityToRobot",
+        "Agents.*.Interaction Orientation.Engagement Type"
+      ],
+      "base_angular_buffer_steps": 1,
+      "profile_buffer_field": "interaction_space_buffer_bands",
+      "uncertainty": "The group is represented as the union of participant sectors and distance bands; no inter-person distance or metric interaction boundary is inferred.",
+      "severity": "hard"
+    },
+    {
+      "rule_id": "photo-view",
+      "version": "2.0.0",
+      "kind": "viewing_region",
+      "trigger": "explicit_photographer_and_subject_roles_with_metric_positions",
+      "participant_selector": "role_matched_photography_participants",
+      "grounding_sources": [
+        "explicit metric coordinates and roles"
+      ],
+      "severity": "hard",
+      "uncertainty": "Authored metric viewing cone. Not grounded from SNEI qualitative cells."
+    }
+  ]
+}
